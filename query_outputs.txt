@@ -1,0 +1,165 @@
+Null display is "(null)".
+=== V1: row reconciliation (raw = clean + rejected) ===
+ raw_posts | clean_posts | rejected_posts | reconciles | skill_rows | distinct_skills 
+-----------+-------------+----------------+------------+------------+-----------------
+      7180 |        7076 |            104 | t          |      17266 |              48
+
+=== V2: coverage ===
+ first_month | last_month | threads | distinct_companies 
+-------------+------------+---------+--------------------
+ 2025-01-01  | 2026-11-01 |      23 |               3040
+
+=== V3: missing values in clean.hn_postings (not imputed) ===
+ role_missing | location_missing | work_mode_missing | employment_type_missing | salary_missing | total 
+--------------+------------------+-------------------+-------------------------+----------------+-------
+         1570 |              652 |               726 |                    2399 |           5414 |  7076
+
+=== E1: free-text header -> columns (pipe format) ===
+ post_id  |                              header_line                               |    company_name     |                 role_title                  |             location_raw              | work_mode | employment_type 
+----------+------------------------------------------------------------------------+---------------------+---------------------------------------------+---------------------------------------+-----------+-----------------
+ 50518905 | outGoing | Software Engineer | Lisbon, Portugal | HYBRID | €25k–€35k + | outGoing            | Software Engineer                           | Lisbon, Portugal / HYBRID             | hybrid    | (null)
+ 50500910 | Early-stage Startup | Software Engineer & Data Analyst | Full-Time | R | Early-stage Startup | Software Engineer & Data Analyst            | REMOTE (US & US Citizen)              | remote    | full_time
+ 50488627 | Common Prefix | Senior Software Engineer | Athens, Greece / REMOTE | F | Common Prefix       | Senior Software Engineer                    | Athens, Greece / REMOTE               | remote    | full_time
+ 50487782 | Joulent | AI Engineer, Company Brain | San Francisco | Onsite | Full-t | Joulent             | AI Engineer, Company Brain                  | San Francisco / Onsite                | onsite    | full_time
+ 50487397 | Bonfire Analytics | Senior Data Scientist, Staff Data Scientist | New  | Bonfire Analytics   | Senior Data Scientist, Staff Data Scientist | New York, NY (FiDi) / ONSITE / HYBRID | hybrid    | full_time
+
+=== E2: header formats that are not pipe-separated ===
+ header_format | posts |                        example_header                        |                           parsed_company                           
+---------------+-------+--------------------------------------------------------------+--------------------------------------------------------------------
+ pipe          |  6386 | Zetier | Multiple US Locations (VA, PA, FL, CA, NY) | ONSITE | Zetier
+ freeform      |   386 | Loop is on a mission to unlock profits trapped in the supply | Loop is on a mission to unlock profits trapped in the supply chain
+ dash          |   162 | Beekeeper Studio - open source database management app - htt | Beekeeper Studio
+ pipe_partial  |   142 | 10x Genomics | REMOTE (US) + ONSITE/HYBRID (Pleasanton, CA)  | 10x Genomics
+
+=== E3: company normalization (YC tags, suffixes, domains) ===
+             company_raw             |            company_name            |           company_key           
+-------------------------------------+------------------------------------+---------------------------------
+ *Confidential Healthcare AI Startup | Confidential Healthcare AI Startup | confidentialhealthcareaistartup
+ Seal (YC S20)                       | Seal                               | seal
+ Piramidal (YC W24)                  | Piramidal                          | piramidal
+ Oscilar.com                         | Oscilar                            | oscilar
+ Clad (YC W23)                       | Clad                               | clad
+ Modash.io                           | Modash                             | modash
+ Baserow (https://baserow.io)        | Baserow                            | baserow
+ *Software Engineer                  | Software Engineer                  | softwareengineer
+
+=== E4: company names flagged, kept but excluded from joins ===
+     company_flag     | posts |                                                                                       examples                                                                                        
+----------------------+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ generic_or_anonymous |    59 | {Stealth,"Drone startup",Company}
+ sentence_not_name    |   197 | {"Loop is on a mission to unlock profits trapped in the supply","Pliant / Backend Engineer / Remote within EU / Full-time","Lead front-end software engineer Auckland / New Zealand"}
+
+=== E5: salary text -> annual numbers (incl. monthly/hourly, non-USD) ===
+ post_id  | cur | period | salary_min | salary_max | salary_annual_min | salary_annual_max |            source_text            
+----------+-----+--------+------------+------------+-------------------+-------------------+-----------------------------------
+ 48361797 | CAD | year   |  120000.00 |  140000.00 |            120000 |            140000 | C$120k–140k
+ 46936963 | CAD | year   |   60000.00 |   80000.00 |             60000 |             80000 | C$60-80k
+ 46859590 | CAD | year   |  130000.00 |  150000.00 |            130000 |            150000 | C$130K-C$150K + equity and benefi
+ 45802089 | CAD | year   |  130000.00 |  150000.00 |            130000 |            150000 | C$130K-C$150K + equity and benefi
+ 45452229 | CAD | year   |  130000.00 |  150000.00 |            130000 |            150000 | C$130K-C$150K + equity and benefi
+ 50518905 | EUR | year   |   25000.00 |   35000.00 |             25000 |             35000 | €25k–€35k + meal allowance + hea
+ 50350810 | EUR | year   |  120000.00 |  200000.00 |            120000 |            200000 | €120k-€200k + equity | https://p
+ 50349294 | EUR | year   |  140000.00 |  185000.00 |            140000 |            185000 | €140k–€185k: https://www.scento.
+
+=== E6: funding figures are NOT read as salary ===
+ post_id  | salary_annual_min | salary_annual_max |                    funding_text                     
+----------+-------------------+-------------------+-----------------------------------------------------
+ 50484305 |            160000 |            200000 | raised $50M+ and is looking for a senior, frontend-
+ 50353098 |            (null) |            (null) | raised $2.7M, have >3 years of runway, and are grow
+ 50342433 |            (null) |            (null) | raised $38.5MM from Coatue, Canaan, Square Peg Capi
+ 50341570 |            (null) |            (null) | raised $42M to support our ultimate vision, a new w
+ 49927319 |            (null) |            (null) | raised $38.5MM from Coatue, Canaan, Square Peg Capi
+
+=== E7: salary values set to NULL, flag kept ===
+    salary_flag     | count 
+--------------------+-------
+ implausible_amount |    32
+ min_gt_max         |     5
+
+=== E8: role taken from the body when the header has none ===
+ post_id  |                    header_line                     |                             role_from_body                             
+----------+----------------------------------------------------+------------------------------------------------------------------------
+ 50380208 | VictoriaMetrics | Remote | EMEA, North America | H | Senior Solution Engineer — North America & EMEA, / Technical Expert En
+ 50369728 | Matcha.fm | REMOTE (Worldwide: US / Canada / Europ | Founding Full-stack Software Engineer : https://matcha.fm/apply/fse / 
+ 50360244 | Coder | https://coder.com/ | Multiple roles | Mult | [1]Senior Customer Support Engineer • North America • Full time
+ 50353951 | ThreatMark | Security, Machine Learning | REMOTE(W | DevOps Engineer (IaaC in AWS) / DevSecOps Engineer / AI Tech Lead (loo
+ 50351794 | Taxnova | London | Hybrid                          | Founding product engineer
+
+=== E9: rejected posts by reason, with an example ===
+          reason           | posts |                                example                                 
+---------------------------+-------+------------------------------------------------------------------------
+ not_a_job_post            |    72 | Edge Delta is hiring: Edited: Thanks for your interest. I need to dele
+ flagged_or_dead           |     9 | [flagged]
+ duplicate_text_same_month |     7 | KingWebmaster | Senior PHP Developer | Fully remote (Europe) We're see
+ job_seeker_not_employer   |     6 | I'm looking for opportunities Please contact at [email removed]  https
+ position_filled_or_closed |     6 | * CLOSED * SiteWorx Software | Director Engineering | Remote (US) / Bo
+ no_company_name           |     3 | ----------------------------------------------------------- 1099 OR Eq
+ deleted_or_empty          |     1 | (null)
+
+=== E10: AI classification ===
+ ai_category | posts | pct  |                                     example_roles                                     
+-------------+-------+------+---------------------------------------------------------------------------------------
+ non_ai      |  3053 | 43.1 | {"Software Engineer","Software Engineer & Data Analyst"}
+ ai_adjacent |  2907 | 41.1 | {"Senior Full Stack Engineer (Frontend-Leaning)","Forward-Deployed Product Engineer"}
+ ai_role     |  1116 | 15.8 | {"AI Engineer, Company Brain","Senior Data Scientist, Staff Data Scientist"}
+
+=== Q1: posts per month and AI share ===
+  month  | posts | pct_ai_role | pct_ai_any 
+---------+-------+-------------+------------
+ 2025-01 |   274 |        15.3 |       46.7
+ 2025-02 |   394 |        13.2 |       42.6
+ 2025-03 |   351 |        12.8 |       46.7
+ 2025-04 |   298 |        16.4 |       51.3
+ 2025-05 |   298 |        14.8 |       49.7
+ 2025-06 |   352 |        15.6 |       51.7
+ 2025-07 |   323 |        16.7 |       53.6
+ 2025-08 |   300 |        14.0 |       57.0
+ 2025-09 |   295 |        14.9 |       53.9
+ 2025-10 |   337 |        18.7 |       57.3
+ 2025-11 |   390 |        16.9 |       60.0
+ 2025-12 |   370 |        19.2 |       56.5
+ 2026-01 |   251 |        15.1 |       61.0
+ 2026-02 |   399 |        14.0 |       61.4
+ 2026-03 |   310 |        12.6 |       58.7
+ 2026-04 |   322 |        17.1 |       61.8
+ 2026-05 |   308 |        15.3 |       59.4
+ 2026-06 |   306 |        17.0 |       65.0
+ 2026-07 |   251 |        14.3 |       60.6
+ 2026-08 |   219 |        15.5 |       70.3
+ 2026-09 |   247 |        17.4 |       66.0
+ 2026-10 |   245 |        19.2 |       63.3
+ 2026-11 |   236 |        17.8 |       66.1
+
+=== Q2: top skills, AI roles vs other posts ===
+   skill    | skill_category | ai_role_posts | other_posts 
+------------+----------------+---------------+-------------
+ Python     | language       |           358 |        1410
+ LLM        | ai_ml          |           326 |         566
+ AI Agents  | ai_ml          |           280 |         597
+ React      | web            |           236 |        1451
+ TypeScript | language       |           236 |        1418
+ AWS        | cloud_infra    |           172 |         916
+ PostgreSQL | data           |           149 |        1040
+ Node.js    | web            |           110 |         563
+ PyTorch    | ai_ml          |           105 |          52
+ Kubernetes | cloud_infra    |            81 |         593
+ RAG        | ai_ml          |            71 |          72
+ GCP        | cloud_infra    |            70 |         342
+ Rust       | language       |            70 |         514
+ Go         | language       |            67 |         410
+ Terraform  | cloud_infra    |            60 |         340
+
+=== Q3: median stated USD pay (annual midpoint) by AI category ===
+ ai_category |  n  | median_mid_usd 
+-------------+-----+----------------
+ ai_adjacent | 572 |         187500
+ ai_role     | 251 |         187500
+ non_ai      | 639 |         175000
+
+=== Q4: work mode by AI category (%) ===
+ ai_category | pct_remote | pct_hybrid | pct_onsite 
+-------------+------------+------------+------------
+ ai_adjacent |       51.1 |       21.1 |       27.8
+ ai_role     |       54.1 |       19.6 |       26.3
+ non_ai      |       62.1 |       18.8 |       19.2
+

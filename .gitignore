@@ -1,0 +1,16 @@
+# generated data (rebuilt by the scripts)
+raw/
+staging/
+
+# secrets
+.env
+*.env
+
+# python / OS
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# superseded files moved aside
+_to_delete/
