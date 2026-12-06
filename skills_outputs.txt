@@ -1,0 +1,146 @@
+Null display is "-".
+=== K1: posts per role family (first role in the title) ===
+      role_family       | posts | pct  | ai_role_posts |                                          example_titles                                           
+------------------------+-------+------+---------------+---------------------------------------------------------------------------------------------------
+ software_general       |  1920 | 27.2 |            68 | {"Software Engineers","Software Development Manager"}
+ unknown                |  1539 | 21.8 |             0 | -
+ full_stack             |   788 | 11.2 |            80 | {"Full-Stack Software Engineering Tech Lead (Py","Full-stack Senior or Staff Engineer"}
+ multiple_roles         |   749 | 10.6 |           324 | {"Senior Backend Engineer (Call Infrastructure)","ML, Backend, Frontend and Product role"}
+ ml_ai_engineer         |   531 |  7.5 |           525 | {"Senior Software Engineer (ML)","Founding AI Engineer"}
+ devops_infra_security  |   371 |  5.3 |            19 | {"Engineering, DevOps, & Product","Senior DevOps Engineer"}
+ backend                |   284 |  4.0 |            20 | {"Backend Rust Engineer - https://zed.dev/jobs/","Backend Software Engineer"}
+ other                  |   248 |  3.5 |            22 | {"Full time, interns/co-ops","Go-To-Market (GTM) Specialist"}
+ product_design         |   117 |  1.7 |             3 | {"Software Engineer, Product Manager, Marketing","Product Manager"}
+ frontend               |   107 |  1.5 |             8 | {"Founding Design & Frontend Engineer","[1] Staff Software Engineer, front-end TypeSc"}
+ mobile                 |    96 |  1.4 |             3 | {"Mobile SDK Developer (iOS/Android/React Nativ","Senior Software Engineers (Rust, iOS, Android"}
+ eng_leadership         |    88 |  1.2 |             3 | {CTO,CTO}
+ data_engineer          |    75 |  1.1 |             2 | {"Sr. Data Engineer I","Senior Product/Data Engineers"}
+ data_science_analytics |    72 |  1.0 |            43 | {"Senior Data Scientist","Senior Data Scientist"}
+ embedded_hardware      |    71 |  1.0 |             2 | {"Embedded Software Engineer","Robotics Software Engineer (Experienced, 3–6 "}
+
+=== K2: most-mentioned skills across all 7,056 posts ===
+   skill    | skill_category | pct_posts 
+------------+----------------+-----------
+ Python     | language       |      24.9
+ TypeScript | language       |      23.3
+ React      | web            |      22.4
+ PostgreSQL | data           |      16.7
+ AWS        | cloud_infra    |      15.3
+ LLM        | ai_ml          |      12.6
+ AI Agents  | ai_ml          |      12.4
+ Kubernetes | cloud_infra    |       9.5
+ Node.js    | web            |       9.4
+ Rust       | language       |       8.3
+ Go         | language       |       6.7
+ Next.js    | web            |       6.0
+ GCP        | cloud_infra    |       5.8
+ Terraform  | cloud_infra    |       5.7
+ Docker     | cloud_infra    |       5.7
+
+=== K3: top 5 skills inside each role family (families with >= 70 posts) ===
+      role_family       | posts |                                     top_skills                                     
+------------------------+-------+------------------------------------------------------------------------------------
+ software_general       |  1920 | Python 26.1%, TypeScript 25.2%, React 24.5%, PostgreSQL 18.7%, AWS 14.7%
+ full_stack             |   788 | React 44.0%, TypeScript 39.1%, PostgreSQL 25.0%, Python 23.0%, AI Agents 19.8%
+ ml_ai_engineer         |   531 | Python 32.8%, LLM 28.4%, AI Agents 24.9%, TypeScript 15.3%, React 12.8%
+ devops_infra_security  |   371 | Kubernetes 33.7%, AWS 31.3%, Python 25.6%, Terraform 24.5%, PostgreSQL 20.2%
+ backend                |   284 | Python 38.4%, PostgreSQL 31.7%, AWS 27.5%, TypeScript 23.9%, React 16.5%
+ product_design         |   117 | TypeScript 13.7%, React 11.1%, PostgreSQL 11.1%, AI Agents 9.4%, React Native 5.1%
+ frontend               |   107 | React 43.9%, TypeScript 39.3%, Next.js 15.0%, AWS 13.1%, PostgreSQL 12.1%
+ mobile                 |    96 | React Native 35.4%, Swift 33.3%, React 28.1%, TypeScript 26.0%, Python 21.9%
+ eng_leadership         |    88 | Python 31.8%, AWS 25.0%, TypeScript 20.5%, PostgreSQL 20.5%, React 19.3%
+ data_engineer          |    75 | Python 42.7%, SQL 26.7%, AWS 26.7%, PostgreSQL 17.3%, dbt 17.3%
+ data_science_analytics |    72 | Python 26.4%, SQL 19.4%, Kubernetes 9.7%, Rust 9.7%, Kafka 8.3%
+ embedded_hardware      |    71 | Python 25.4%, Rust 19.7%, C++ 15.5%, TypeScript 12.7%, AWS 5.6%
+
+=== K4: most distinctive skills per family (lift = share in family / share overall; share >= 5%) ===
+      role_family       |                                              distinctive                                              
+------------------------+-------------------------------------------------------------------------------------------------------
+ backend                | Kafka 5.3% (x3.58), Go 15.5% (x2.31), Docker 11.6% (x2.04), PostgreSQL 31.7% (x1.89)
+ data_engineer          | Airflow 16.0% (x20.91), dbt 17.3% (x19.41), Spark 8.0% (x10.86), Snowflake 10.7% (x7.31)
+ data_science_analytics | Scala 6.9% (x8.17), Kafka 8.3% (x5.65), SQL 19.4% (x5.04), Snowflake 6.9% (x4.76)
+ devops_infra_security  | Terraform 24.5% (x4.34), Kubernetes 33.7% (x3.54), Azure 8.9% (x3.51), Docker 15.9% (x2.80)
+ embedded_hardware      | C++ 15.5% (x3.60), Rust 19.7% (x2.38), Python 25.4% (x1.02), TypeScript 12.7% (x0.54)
+ eng_leadership         | Node.js 15.9% (x1.69), AWS 25.0% (x1.63), SQL 5.7% (x1.47), Python 31.8% (x1.28)
+ frontend               | React Native 12.1% (x4.12), Next.js 15.0% (x2.48), React 43.9% (x1.96), JavaScript 6.5% (x1.80)
+ full_stack             | Next.js 15.4% (x2.54), React 44.0% (x1.97), Node.js 18.1% (x1.93), TypeScript 39.1% (x1.68)
+ ml_ai_engineer         | Fine-tuning 7.2% (x5.32), PyTorch 10.4% (x4.72), RAG 8.3% (x4.18), Computer Vision 5.1% (x2.54)
+ mobile                 | Swift 33.3% (x22.62), React Native 35.4% (x12.01), Kotlin 19.8% (x10.74), C++ 13.5% (x3.14)
+ product_design         | React Native 5.1% (x1.74), AI Agents 9.4% (x0.76), PostgreSQL 11.1% (x0.66), TypeScript 13.7% (x0.59)
+ software_general       | JavaScript 5.4% (x1.48), Ruby 6.4% (x1.47), C++ 6.3% (x1.46), Rust 9.6% (x1.16)
+
+=== K5: ML/AI engineers vs general software engineers (share of posts, %) ===
+      skill      | ml_ai_engineer | software_general | difference_pts 
+-----------------+----------------+------------------+----------------
+ LLM             |           28.4 |              9.6 |           18.8
+ AI Agents       |           24.9 |             12.0 |           12.9
+ PyTorch         |           10.4 |              0.6 |            9.8
+ Python          |           32.8 |             26.1 |            6.7
+ Fine-tuning     |            7.2 |              0.6 |            6.6
+ RAG             |            8.3 |              1.9 |            6.4
+ Computer Vision |            5.1 |              0.8 |            4.3
+ GCP             |            5.5 |              4.0 |            1.5
+ Go              |            7.2 |              6.9 |            0.3
+ Next.js         |            3.4 |              5.6 |           -2.2
+ AWS             |           12.2 |             14.7 |           -2.5
+ Kubernetes      |            6.4 |              9.9 |           -3.5
+ JavaScript      |            1.9 |              5.4 |           -3.5
+ Rust            |            5.8 |              9.6 |           -3.8
+ C++             |            2.4 |              6.3 |           -3.9
+ Ruby            |            2.1 |              6.4 |           -4.3
+ Node.js         |            3.6 |              9.5 |           -5.9
+ TypeScript      |           15.3 |             25.2 |           -9.9
+ PostgreSQL      |            7.3 |             18.7 |          -11.4
+ React           |           12.8 |             24.5 |          -11.7
+
+=== K6: change 2025 -> 2026, all posts (3,977 and 3,079 posts; skills at >= 3%; |z| >= 2 = likely real) ===
+    skill     | pct_2025 | pct_2026 | change_pts |   z   
+--------------+----------+----------+------------+-------
+ AI Agents    |      9.9 |     15.6 |        5.7 |  7.19
+ PostgreSQL   |     15.4 |     18.5 |        3.1 |  3.51
+ Rust         |      7.7 |      9.0 |        1.3 |  1.84
+ LLM          |     12.1 |     13.2 |        1.1 |  1.30
+ Next.js      |      5.6 |      6.6 |        1.0 |  1.62
+ Python       |     24.5 |     25.5 |        1.0 |  0.89
+ SQL          |      3.6 |      4.2 |        0.6 |  1.16
+ Terraform    |      5.4 |      5.9 |        0.5 |  0.92
+ AWS          |     15.1 |     15.6 |        0.5 |  0.52
+ C++          |      4.1 |      4.6 |        0.5 |  1.10
+ Docker       |      5.5 |      5.9 |        0.4 |  0.83
+ Kubernetes   |      9.4 |      9.7 |        0.3 |  0.39
+ Java         |      3.3 |      3.6 |        0.3 |  0.52
+ React Native |      2.8 |      3.1 |        0.3 |  0.74
+ TypeScript   |     23.2 |     23.4 |        0.2 |  0.14
+ React        |     22.5 |     22.3 |       -0.2 | -0.17
+ Node.js      |      9.5 |      9.3 |       -0.2 | -0.34
+ Ruby         |      4.7 |      4.0 |       -0.7 | -1.46
+ JavaScript   |      3.9 |      3.2 |       -0.7 | -1.63
+ GCP          |      6.3 |      5.3 |       -1.0 | -1.78
+ Go           |      7.3 |      6.0 |       -1.3 | -2.19
+
+=== K7: change 2025 -> 2026, AI-role posts only (631 and 491 posts; skills at >= 4%; |z| >= 2 = likely real) ===
+      skill      | pct_2025 | pct_2026 | change_pts |   z   
+-----------------+----------+----------+------------+-------
+ AI Agents       |     20.8 |     30.5 |        9.7 |  3.75
+ RAG             |      3.6 |      9.8 |        6.2 |  4.18
+ PostgreSQL      |     11.9 |     15.1 |        3.2 |  1.56
+ AWS             |     14.4 |     16.5 |        2.1 |  0.96
+ OpenAI API      |      3.2 |      5.1 |        1.9 |  1.63
+ PyTorch         |      8.9 |     10.4 |        1.5 |  0.86
+ Python          |     31.7 |     33.0 |        1.3 |  0.46
+ Terraform       |      5.1 |      5.7 |        0.6 |  0.47
+ Azure           |      4.0 |      4.5 |        0.5 |  0.43
+ Go              |      6.0 |      6.5 |        0.5 |  0.34
+ Rust            |      6.3 |      6.1 |       -0.2 | -0.16
+ Docker          |      4.9 |      4.5 |       -0.4 | -0.34
+ GCP             |      6.7 |      6.3 |       -0.4 | -0.23
+ Kubernetes      |      7.8 |      7.1 |       -0.7 | -0.40
+ Fine-tuning     |      5.4 |      4.7 |       -0.7 | -0.53
+ Hugging Face    |      4.0 |      3.1 |       -0.9 | -0.81
+ Computer Vision |      5.2 |      3.7 |       -1.5 | -1.25
+ LLM             |     30.4 |     28.3 |       -2.1 | -0.77
+ Next.js         |      5.9 |      3.7 |       -2.2 | -1.69
+ TypeScript      |     22.5 |     20.0 |       -2.5 | -1.03
+ Node.js         |     11.4 |      7.7 |       -3.7 | -2.05
+ React           |     22.7 |     17.7 |       -5.0 | -2.03
+

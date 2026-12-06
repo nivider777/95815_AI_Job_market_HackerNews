@@ -1,0 +1,736 @@
+role_family,skill,skill_category,n_posts_family,n_posts_with_skill,pct_posts,pct_all_posts,lift
+backend,AI Agents,ai_ml,284,31,10.9,12.4,0.88
+backend,AWS,cloud_infra,284,78,27.5,15.3,1.79
+backend,Airflow,data,284,0,0.0,0.8,0.00
+backend,Azure,cloud_infra,284,8,2.8,2.5,1.11
+backend,C#,language,284,7,2.5,2.6,0.96
+backend,C++,language,284,6,2.1,4.3,0.49
+backend,CUDA,ai_ml,284,0,0.0,0.8,0.00
+backend,ClickHouse,data,284,6,2.1,1.1,1.89
+backend,Computer Vision,ai_ml,284,4,1.4,2.0,0.70
+backend,Django,web,284,13,4.6,2.6,1.74
+backend,Docker,cloud_infra,284,33,11.6,5.7,2.04
+backend,Elixir,language,284,3,1.1,1.1,0.92
+backend,Fine-tuning,ai_ml,284,1,0.4,1.3,0.26
+backend,GCP,cloud_infra,284,25,8.8,5.8,1.51
+backend,Go,language,284,44,15.5,6.7,2.31
+backend,Hugging Face,ai_ml,284,1,0.4,0.9,0.38
+backend,JAX,ai_ml,284,0,0.0,0.2,0.00
+backend,Java,language,284,16,5.6,3.4,1.64
+backend,JavaScript,language,284,3,1.1,3.6,0.29
+backend,Kafka,data,284,15,5.3,1.5,3.58
+backend,Kotlin,language,284,5,1.8,1.8,0.96
+backend,Kubernetes,cloud_infra,284,39,13.7,9.5,1.44
+backend,LLM,ai_ml,284,19,6.7,12.6,0.53
+backend,LangChain,ai_ml,284,1,0.4,0.7,0.49
+backend,MLOps,ai_ml,284,0,0.0,0.9,0.00
+backend,MongoDB,data,284,11,3.9,1.9,1.99
+backend,NLP,ai_ml,284,4,1.4,0.8,1.74
+backend,Next.js,web,284,6,2.1,6.0,0.35
+backend,Node.js,web,284,30,10.6,9.4,1.12
+backend,OpenAI API,ai_ml,284,4,1.4,2.0,0.71
+backend,PostgreSQL,data,284,90,31.7,16.7,1.89
+backend,PyTorch,ai_ml,284,2,0.7,2.2,0.32
+backend,Python,language,284,109,38.4,24.9,1.54
+backend,RAG,ai_ml,284,0,0.0,2.0,0.00
+backend,React,web,284,47,16.5,22.4,0.74
+backend,React Native,web,284,1,0.4,2.9,0.12
+backend,Reinforcement Learning,ai_ml,284,0,0.0,0.4,0.00
+backend,Ruby,language,284,11,3.9,4.4,0.89
+backend,Rust,language,284,36,12.7,8.3,1.53
+backend,SQL,language,284,13,4.6,3.9,1.19
+backend,Scala,language,284,10,3.5,0.9,4.14
+backend,Snowflake,data,284,3,1.1,1.5,0.72
+backend,Spark,data,284,4,1.4,0.7,1.91
+backend,Swift,language,284,5,1.8,1.5,1.19
+backend,TensorFlow,ai_ml,284,0,0.0,0.5,0.00
+backend,Terraform,cloud_infra,284,29,10.2,5.7,1.81
+backend,TypeScript,language,284,68,23.9,23.3,1.03
+backend,Vector DB,ai_ml,284,4,1.4,0.9,1.53
+backend,dbt,data,284,5,1.8,0.9,1.97
+data_engineer,AI Agents,ai_ml,75,3,4.0,12.4,0.32
+data_engineer,AWS,cloud_infra,75,20,26.7,15.3,1.74
+data_engineer,Airflow,data,75,12,16.0,0.8,20.91
+data_engineer,Azure,cloud_infra,75,4,5.3,2.5,2.10
+data_engineer,C#,language,75,0,0.0,2.6,0.00
+data_engineer,C++,language,75,2,2.7,4.3,0.62
+data_engineer,CUDA,ai_ml,75,0,0.0,0.8,0.00
+data_engineer,ClickHouse,data,75,5,6.7,1.1,5.95
+data_engineer,Computer Vision,ai_ml,75,0,0.0,2.0,0.00
+data_engineer,Django,web,75,1,1.3,2.6,0.51
+data_engineer,Docker,cloud_infra,75,8,10.7,5.7,1.88
+data_engineer,Elixir,language,75,0,0.0,1.1,0.00
+data_engineer,Fine-tuning,ai_ml,75,0,0.0,1.3,0.00
+data_engineer,GCP,cloud_infra,75,9,12.0,5.8,2.06
+data_engineer,Go,language,75,6,8.0,6.7,1.19
+data_engineer,Hugging Face,ai_ml,75,0,0.0,0.9,0.00
+data_engineer,JAX,ai_ml,75,0,0.0,0.2,0.00
+data_engineer,Java,language,75,6,8.0,3.4,2.32
+data_engineer,JavaScript,language,75,1,1.3,3.6,0.37
+data_engineer,Kafka,data,75,3,4.0,1.5,2.71
+data_engineer,Kotlin,language,75,0,0.0,1.8,0.00
+data_engineer,Kubernetes,cloud_infra,75,7,9.3,9.5,0.98
+data_engineer,LLM,ai_ml,75,2,2.7,12.6,0.21
+data_engineer,LangChain,ai_ml,75,0,0.0,0.7,0.00
+data_engineer,MLOps,ai_ml,75,0,0.0,0.9,0.00
+data_engineer,MongoDB,data,75,2,2.7,1.9,1.37
+data_engineer,NLP,ai_ml,75,0,0.0,0.8,0.00
+data_engineer,Next.js,web,75,0,0.0,6.0,0.00
+data_engineer,Node.js,web,75,4,5.3,9.4,0.57
+data_engineer,OpenAI API,ai_ml,75,1,1.3,2.0,0.68
+data_engineer,PostgreSQL,data,75,13,17.3,16.7,1.04
+data_engineer,PyTorch,ai_ml,75,0,0.0,2.2,0.00
+data_engineer,Python,language,75,32,42.7,24.9,1.71
+data_engineer,RAG,ai_ml,75,0,0.0,2.0,0.00
+data_engineer,React,web,75,3,4.0,22.4,0.18
+data_engineer,React Native,web,75,0,0.0,2.9,0.00
+data_engineer,Reinforcement Learning,ai_ml,75,0,0.0,0.4,0.00
+data_engineer,Ruby,language,75,2,2.7,4.4,0.61
+data_engineer,Rust,language,75,10,13.3,8.3,1.61
+data_engineer,SQL,language,75,20,26.7,3.9,6.92
+data_engineer,Scala,language,75,1,1.3,0.9,1.57
+data_engineer,Snowflake,data,75,8,10.7,1.5,7.31
+data_engineer,Spark,data,75,6,8.0,0.7,10.86
+data_engineer,Swift,language,75,0,0.0,1.5,0.00
+data_engineer,TensorFlow,ai_ml,75,0,0.0,0.5,0.00
+data_engineer,Terraform,cloud_infra,75,10,13.3,5.7,2.36
+data_engineer,TypeScript,language,75,11,14.7,23.3,0.63
+data_engineer,Vector DB,ai_ml,75,1,1.3,0.9,1.45
+data_engineer,dbt,data,75,13,17.3,0.9,19.41
+data_science_analytics,AI Agents,ai_ml,72,4,5.6,12.4,0.45
+data_science_analytics,AWS,cloud_infra,72,4,5.6,15.3,0.36
+data_science_analytics,Airflow,data,72,0,0.0,0.8,0.00
+data_science_analytics,Azure,cloud_infra,72,2,2.8,2.5,1.09
+data_science_analytics,C#,language,72,1,1.4,2.6,0.54
+data_science_analytics,C++,language,72,0,0.0,4.3,0.00
+data_science_analytics,CUDA,ai_ml,72,0,0.0,0.8,0.00
+data_science_analytics,ClickHouse,data,72,0,0.0,1.1,0.00
+data_science_analytics,Computer Vision,ai_ml,72,0,0.0,2.0,0.00
+data_science_analytics,Django,web,72,0,0.0,2.6,0.00
+data_science_analytics,Docker,cloud_infra,72,0,0.0,5.7,0.00
+data_science_analytics,Elixir,language,72,0,0.0,1.1,0.00
+data_science_analytics,Fine-tuning,ai_ml,72,0,0.0,1.3,0.00
+data_science_analytics,GCP,cloud_infra,72,2,2.8,5.8,0.48
+data_science_analytics,Go,language,72,5,6.9,6.7,1.03
+data_science_analytics,Hugging Face,ai_ml,72,0,0.0,0.9,0.00
+data_science_analytics,JAX,ai_ml,72,0,0.0,0.2,0.00
+data_science_analytics,Java,language,72,5,6.9,3.4,2.02
+data_science_analytics,JavaScript,language,72,1,1.4,3.6,0.38
+data_science_analytics,Kafka,data,72,6,8.3,1.5,5.65
+data_science_analytics,Kotlin,language,72,1,1.4,1.8,0.75
+data_science_analytics,Kubernetes,cloud_infra,72,7,9.7,9.5,1.02
+data_science_analytics,LLM,ai_ml,72,2,2.8,12.6,0.22
+data_science_analytics,LangChain,ai_ml,72,0,0.0,0.7,0.00
+data_science_analytics,MLOps,ai_ml,72,2,2.8,0.9,3.21
+data_science_analytics,MongoDB,data,72,0,0.0,1.9,0.00
+data_science_analytics,NLP,ai_ml,72,1,1.4,0.8,1.72
+data_science_analytics,Next.js,web,72,0,0.0,6.0,0.00
+data_science_analytics,Node.js,web,72,0,0.0,9.4,0.00
+data_science_analytics,OpenAI API,ai_ml,72,0,0.0,2.0,0.00
+data_science_analytics,PostgreSQL,data,72,6,8.3,16.7,0.50
+data_science_analytics,PyTorch,ai_ml,72,5,6.9,2.2,3.16
+data_science_analytics,Python,language,72,19,26.4,24.9,1.06
+data_science_analytics,RAG,ai_ml,72,0,0.0,2.0,0.00
+data_science_analytics,React,web,72,3,4.2,22.4,0.19
+data_science_analytics,React Native,web,72,1,1.4,2.9,0.47
+data_science_analytics,Reinforcement Learning,ai_ml,72,1,1.4,0.4,3.16
+data_science_analytics,Ruby,language,72,2,2.8,4.4,0.64
+data_science_analytics,Rust,language,72,7,9.7,8.3,1.17
+data_science_analytics,SQL,language,72,14,19.4,3.9,5.04
+data_science_analytics,Scala,language,72,5,6.9,0.9,8.17
+data_science_analytics,Snowflake,data,72,5,6.9,1.5,4.76
+data_science_analytics,Spark,data,72,0,0.0,0.7,0.00
+data_science_analytics,Swift,language,72,0,0.0,1.5,0.00
+data_science_analytics,TensorFlow,ai_ml,72,0,0.0,0.5,0.00
+data_science_analytics,Terraform,cloud_infra,72,5,6.9,5.7,1.23
+data_science_analytics,TypeScript,language,72,2,2.8,23.3,0.12
+data_science_analytics,Vector DB,ai_ml,72,0,0.0,0.9,0.00
+data_science_analytics,dbt,data,72,0,0.0,0.9,0.00
+devops_infra_security,AI Agents,ai_ml,371,19,5.1,12.4,0.41
+devops_infra_security,AWS,cloud_infra,371,116,31.3,15.3,2.04
+devops_infra_security,Airflow,data,371,2,0.5,0.8,0.70
+devops_infra_security,Azure,cloud_infra,371,33,8.9,2.5,3.51
+devops_infra_security,C#,language,371,7,1.9,2.6,0.74
+devops_infra_security,C++,language,371,22,5.9,4.3,1.38
+devops_infra_security,CUDA,ai_ml,371,2,0.5,0.8,0.70
+devops_infra_security,ClickHouse,data,371,5,1.3,1.1,1.20
+devops_infra_security,Computer Vision,ai_ml,371,0,0.0,2.0,0.00
+devops_infra_security,Django,web,371,4,1.1,2.6,0.41
+devops_infra_security,Docker,cloud_infra,371,59,15.9,5.7,2.80
+devops_infra_security,Elixir,language,371,3,0.8,1.1,0.70
+devops_infra_security,Fine-tuning,ai_ml,371,1,0.3,1.3,0.20
+devops_infra_security,GCP,cloud_infra,371,53,14.3,5.8,2.45
+devops_infra_security,Go,language,371,41,11.1,6.7,1.65
+devops_infra_security,Hugging Face,ai_ml,371,0,0.0,0.9,0.00
+devops_infra_security,JAX,ai_ml,371,0,0.0,0.2,0.00
+devops_infra_security,Java,language,371,19,5.1,3.4,1.49
+devops_infra_security,JavaScript,language,371,8,2.2,3.6,0.59
+devops_infra_security,Kafka,data,371,6,1.6,1.5,1.10
+devops_infra_security,Kotlin,language,371,3,0.8,1.8,0.44
+devops_infra_security,Kubernetes,cloud_infra,371,125,33.7,9.5,3.54
+devops_infra_security,LLM,ai_ml,371,20,5.4,12.6,0.43
+devops_infra_security,LangChain,ai_ml,371,0,0.0,0.7,0.00
+devops_infra_security,MLOps,ai_ml,371,11,3.0,0.9,3.43
+devops_infra_security,MongoDB,data,371,10,2.7,1.9,1.39
+devops_infra_security,NLP,ai_ml,371,0,0.0,0.8,0.00
+devops_infra_security,Next.js,web,371,5,1.3,6.0,0.22
+devops_infra_security,Node.js,web,371,36,9.7,9.4,1.03
+devops_infra_security,OpenAI API,ai_ml,371,8,2.2,2.0,1.09
+devops_infra_security,PostgreSQL,data,371,75,20.2,16.7,1.21
+devops_infra_security,PyTorch,ai_ml,371,10,2.7,2.2,1.23
+devops_infra_security,Python,language,371,95,25.6,24.9,1.03
+devops_infra_security,RAG,ai_ml,371,0,0.0,2.0,0.00
+devops_infra_security,React,web,371,27,7.3,22.4,0.32
+devops_infra_security,React Native,web,371,4,1.1,2.9,0.37
+devops_infra_security,Reinforcement Learning,ai_ml,371,0,0.0,0.4,0.00
+devops_infra_security,Ruby,language,371,19,5.1,4.4,1.17
+devops_infra_security,Rust,language,371,47,12.7,8.3,1.53
+devops_infra_security,SQL,language,371,8,2.2,3.9,0.56
+devops_infra_security,Scala,language,371,3,0.8,0.9,0.95
+devops_infra_security,Snowflake,data,371,2,0.5,1.5,0.37
+devops_infra_security,Spark,data,371,1,0.3,0.7,0.37
+devops_infra_security,Swift,language,371,1,0.3,1.5,0.18
+devops_infra_security,TensorFlow,ai_ml,371,0,0.0,0.5,0.00
+devops_infra_security,Terraform,cloud_infra,371,91,24.5,5.7,4.34
+devops_infra_security,TypeScript,language,371,53,14.3,23.3,0.61
+devops_infra_security,Vector DB,ai_ml,371,1,0.3,0.9,0.29
+devops_infra_security,dbt,data,371,0,0.0,0.9,0.00
+embedded_hardware,AI Agents,ai_ml,71,0,0.0,12.4,0.00
+embedded_hardware,AWS,cloud_infra,71,4,5.6,15.3,0.37
+embedded_hardware,Airflow,data,71,0,0.0,0.8,0.00
+embedded_hardware,Azure,cloud_infra,71,0,0.0,2.5,0.00
+embedded_hardware,C#,language,71,0,0.0,2.6,0.00
+embedded_hardware,C++,language,71,11,15.5,4.3,3.60
+embedded_hardware,CUDA,ai_ml,71,3,4.2,0.8,5.52
+embedded_hardware,ClickHouse,data,71,0,0.0,1.1,0.00
+embedded_hardware,Computer Vision,ai_ml,71,2,2.8,2.0,1.41
+embedded_hardware,Django,web,71,0,0.0,2.6,0.00
+embedded_hardware,Docker,cloud_infra,71,0,0.0,5.7,0.00
+embedded_hardware,Elixir,language,71,0,0.0,1.1,0.00
+embedded_hardware,Fine-tuning,ai_ml,71,0,0.0,1.3,0.00
+embedded_hardware,GCP,cloud_infra,71,0,0.0,5.8,0.00
+embedded_hardware,Go,language,71,0,0.0,6.7,0.00
+embedded_hardware,Hugging Face,ai_ml,71,0,0.0,0.9,0.00
+embedded_hardware,JAX,ai_ml,71,1,1.4,0.2,9.03
+embedded_hardware,Java,language,71,0,0.0,3.4,0.00
+embedded_hardware,JavaScript,language,71,0,0.0,3.6,0.00
+embedded_hardware,Kafka,data,71,0,0.0,1.5,0.00
+embedded_hardware,Kotlin,language,71,0,0.0,1.8,0.00
+embedded_hardware,Kubernetes,cloud_infra,71,0,0.0,9.5,0.00
+embedded_hardware,LLM,ai_ml,71,0,0.0,12.6,0.00
+embedded_hardware,LangChain,ai_ml,71,0,0.0,0.7,0.00
+embedded_hardware,MLOps,ai_ml,71,0,0.0,0.9,0.00
+embedded_hardware,MongoDB,data,71,0,0.0,1.9,0.00
+embedded_hardware,NLP,ai_ml,71,0,0.0,0.8,0.00
+embedded_hardware,Next.js,web,71,0,0.0,6.0,0.00
+embedded_hardware,Node.js,web,71,1,1.4,9.4,0.15
+embedded_hardware,OpenAI API,ai_ml,71,0,0.0,2.0,0.00
+embedded_hardware,PostgreSQL,data,71,0,0.0,16.7,0.00
+embedded_hardware,PyTorch,ai_ml,71,0,0.0,2.2,0.00
+embedded_hardware,Python,language,71,18,25.4,24.9,1.02
+embedded_hardware,RAG,ai_ml,71,0,0.0,2.0,0.00
+embedded_hardware,React,web,71,1,1.4,22.4,0.06
+embedded_hardware,React Native,web,71,0,0.0,2.9,0.00
+embedded_hardware,Reinforcement Learning,ai_ml,71,0,0.0,0.4,0.00
+embedded_hardware,Ruby,language,71,1,1.4,4.4,0.32
+embedded_hardware,Rust,language,71,14,19.7,8.3,2.38
+embedded_hardware,SQL,language,71,0,0.0,3.9,0.00
+embedded_hardware,Scala,language,71,0,0.0,0.9,0.00
+embedded_hardware,Snowflake,data,71,0,0.0,1.5,0.00
+embedded_hardware,Spark,data,71,0,0.0,0.7,0.00
+embedded_hardware,Swift,language,71,0,0.0,1.5,0.00
+embedded_hardware,TensorFlow,ai_ml,71,0,0.0,0.5,0.00
+embedded_hardware,Terraform,cloud_infra,71,0,0.0,5.7,0.00
+embedded_hardware,TypeScript,language,71,9,12.7,23.3,0.54
+embedded_hardware,Vector DB,ai_ml,71,0,0.0,0.9,0.00
+embedded_hardware,dbt,data,71,0,0.0,0.9,0.00
+eng_leadership,AI Agents,ai_ml,88,13,14.8,12.4,1.19
+eng_leadership,AWS,cloud_infra,88,22,25.0,15.3,1.63
+eng_leadership,Airflow,data,88,2,2.3,0.8,2.97
+eng_leadership,Azure,cloud_infra,88,0,0.0,2.5,0.00
+eng_leadership,C#,language,88,2,2.3,2.6,0.89
+eng_leadership,C++,language,88,3,3.4,4.3,0.79
+eng_leadership,CUDA,ai_ml,88,1,1.1,0.8,1.48
+eng_leadership,ClickHouse,data,88,0,0.0,1.1,0.00
+eng_leadership,Computer Vision,ai_ml,88,0,0.0,2.0,0.00
+eng_leadership,Django,web,88,2,2.3,2.6,0.86
+eng_leadership,Docker,cloud_infra,88,4,4.5,5.7,0.80
+eng_leadership,Elixir,language,88,2,2.3,1.1,1.98
+eng_leadership,Fine-tuning,ai_ml,88,0,0.0,1.3,0.00
+eng_leadership,GCP,cloud_infra,88,5,5.7,5.8,0.98
+eng_leadership,Go,language,88,6,6.8,6.7,1.01
+eng_leadership,Hugging Face,ai_ml,88,1,1.1,0.9,1.23
+eng_leadership,JAX,ai_ml,88,0,0.0,0.2,0.00
+eng_leadership,Java,language,88,3,3.4,3.4,0.99
+eng_leadership,JavaScript,language,88,3,3.4,3.6,0.94
+eng_leadership,Kafka,data,88,2,2.3,1.5,1.54
+eng_leadership,Kotlin,language,88,3,3.4,1.8,1.85
+eng_leadership,Kubernetes,cloud_infra,88,10,11.4,9.5,1.19
+eng_leadership,LLM,ai_ml,88,12,13.6,12.6,1.08
+eng_leadership,LangChain,ai_ml,88,4,4.5,0.7,6.29
+eng_leadership,MLOps,ai_ml,88,2,2.3,0.9,2.63
+eng_leadership,MongoDB,data,88,2,2.3,1.9,1.17
+eng_leadership,NLP,ai_ml,88,1,1.1,0.8,1.41
+eng_leadership,Next.js,web,88,6,6.8,6.0,1.13
+eng_leadership,Node.js,web,88,14,15.9,9.4,1.69
+eng_leadership,OpenAI API,ai_ml,88,2,2.3,2.0,1.15
+eng_leadership,PostgreSQL,data,88,18,20.5,16.7,1.22
+eng_leadership,PyTorch,ai_ml,88,3,3.4,2.2,1.55
+eng_leadership,Python,language,88,28,31.8,24.9,1.28
+eng_leadership,RAG,ai_ml,88,1,1.1,2.0,0.57
+eng_leadership,React,web,88,17,19.3,22.4,0.86
+eng_leadership,React Native,web,88,2,2.3,2.9,0.77
+eng_leadership,Reinforcement Learning,ai_ml,88,0,0.0,0.4,0.00
+eng_leadership,Ruby,language,88,1,1.1,4.4,0.26
+eng_leadership,Rust,language,88,6,6.8,8.3,0.82
+eng_leadership,SQL,language,88,5,5.7,3.9,1.47
+eng_leadership,Scala,language,88,0,0.0,0.9,0.00
+eng_leadership,Snowflake,data,88,2,2.3,1.5,1.56
+eng_leadership,Spark,data,88,1,1.1,0.7,1.54
+eng_leadership,Swift,language,88,2,2.3,1.5,1.54
+eng_leadership,TensorFlow,ai_ml,88,1,1.1,0.5,2.11
+eng_leadership,Terraform,cloud_infra,88,6,6.8,5.7,1.21
+eng_leadership,TypeScript,language,88,18,20.5,23.3,0.88
+eng_leadership,Vector DB,ai_ml,88,3,3.4,0.9,3.70
+eng_leadership,dbt,data,88,2,2.3,0.9,2.55
+frontend,AI Agents,ai_ml,107,7,6.5,12.4,0.53
+frontend,AWS,cloud_infra,107,14,13.1,15.3,0.85
+frontend,Airflow,data,107,0,0.0,0.8,0.00
+frontend,Azure,cloud_infra,107,0,0.0,2.5,0.00
+frontend,C#,language,107,0,0.0,2.6,0.00
+frontend,C++,language,107,1,0.9,4.3,0.22
+frontend,CUDA,ai_ml,107,0,0.0,0.8,0.00
+frontend,ClickHouse,data,107,1,0.9,1.1,0.83
+frontend,Computer Vision,ai_ml,107,0,0.0,2.0,0.00
+frontend,Django,web,107,0,0.0,2.6,0.00
+frontend,Docker,cloud_infra,107,3,2.8,5.7,0.49
+frontend,Elixir,language,107,0,0.0,1.1,0.00
+frontend,Fine-tuning,ai_ml,107,0,0.0,1.3,0.00
+frontend,GCP,cloud_infra,107,1,0.9,5.8,0.16
+frontend,Go,language,107,4,3.7,6.7,0.56
+frontend,Hugging Face,ai_ml,107,1,0.9,0.9,1.01
+frontend,JAX,ai_ml,107,0,0.0,0.2,0.00
+frontend,Java,language,107,2,1.9,3.4,0.54
+frontend,JavaScript,language,107,7,6.5,3.6,1.80
+frontend,Kafka,data,107,0,0.0,1.5,0.00
+frontend,Kotlin,language,107,0,0.0,1.8,0.00
+frontend,Kubernetes,cloud_infra,107,2,1.9,9.5,0.20
+frontend,LLM,ai_ml,107,7,6.5,12.6,0.52
+frontend,LangChain,ai_ml,107,0,0.0,0.7,0.00
+frontend,MLOps,ai_ml,107,0,0.0,0.9,0.00
+frontend,MongoDB,data,107,2,1.9,1.9,0.96
+frontend,NLP,ai_ml,107,0,0.0,0.8,0.00
+frontend,Next.js,web,107,16,15.0,6.0,2.48
+frontend,Node.js,web,107,10,9.3,9.4,0.99
+frontend,OpenAI API,ai_ml,107,1,0.9,2.0,0.47
+frontend,PostgreSQL,data,107,13,12.1,16.7,0.73
+frontend,PyTorch,ai_ml,107,0,0.0,2.2,0.00
+frontend,Python,language,107,5,4.7,24.9,0.19
+frontend,RAG,ai_ml,107,1,0.9,2.0,0.47
+frontend,React,web,107,47,43.9,22.4,1.96
+frontend,React Native,web,107,13,12.1,2.9,4.12
+frontend,Reinforcement Learning,ai_ml,107,0,0.0,0.4,0.00
+frontend,Ruby,language,107,3,2.8,4.4,0.64
+frontend,Rust,language,107,5,4.7,8.3,0.56
+frontend,SQL,language,107,1,0.9,3.9,0.24
+frontend,Scala,language,107,0,0.0,0.9,0.00
+frontend,Snowflake,data,107,1,0.9,1.5,0.64
+frontend,Spark,data,107,0,0.0,0.7,0.00
+frontend,Swift,language,107,0,0.0,1.5,0.00
+frontend,TensorFlow,ai_ml,107,0,0.0,0.5,0.00
+frontend,Terraform,cloud_infra,107,1,0.9,5.7,0.17
+frontend,TypeScript,language,107,42,39.3,23.3,1.69
+frontend,Vector DB,ai_ml,107,0,0.0,0.9,0.00
+frontend,dbt,data,107,0,0.0,0.9,0.00
+full_stack,AI Agents,ai_ml,788,156,19.8,12.4,1.60
+full_stack,AWS,cloud_infra,788,145,18.4,15.3,1.20
+full_stack,Airflow,data,788,2,0.3,0.8,0.33
+full_stack,Azure,cloud_infra,788,13,1.6,2.5,0.65
+full_stack,C#,language,788,25,3.2,2.6,1.24
+full_stack,C++,language,788,10,1.3,4.3,0.29
+full_stack,CUDA,ai_ml,788,0,0.0,0.8,0.00
+full_stack,ClickHouse,data,788,16,2.0,1.1,1.81
+full_stack,Computer Vision,ai_ml,788,16,2.0,2.0,1.02
+full_stack,Django,web,788,36,4.6,2.6,1.73
+full_stack,Docker,cloud_infra,788,60,7.6,5.7,1.34
+full_stack,Elixir,language,788,16,2.0,1.1,1.77
+full_stack,Fine-tuning,ai_ml,788,9,1.1,1.3,0.85
+full_stack,GCP,cloud_infra,788,49,6.2,5.8,1.07
+full_stack,Go,language,788,27,3.4,6.7,0.51
+full_stack,Hugging Face,ai_ml,788,2,0.3,0.9,0.28
+full_stack,JAX,ai_ml,788,0,0.0,0.2,0.00
+full_stack,Java,language,788,16,2.0,3.4,0.59
+full_stack,JavaScript,language,788,35,4.4,3.6,1.22
+full_stack,Kafka,data,788,5,0.6,1.5,0.43
+full_stack,Kotlin,language,788,6,0.8,1.8,0.41
+full_stack,Kubernetes,cloud_infra,788,59,7.5,9.5,0.79
+full_stack,LLM,ai_ml,788,122,15.5,12.6,1.23
+full_stack,LangChain,ai_ml,788,3,0.4,0.7,0.53
+full_stack,MLOps,ai_ml,788,6,0.8,0.9,0.88
+full_stack,MongoDB,data,788,24,3.0,1.9,1.57
+full_stack,NLP,ai_ml,788,6,0.8,0.8,0.94
+full_stack,Next.js,web,788,121,15.4,6.0,2.54
+full_stack,Node.js,web,788,143,18.1,9.4,1.93
+full_stack,OpenAI API,ai_ml,788,18,2.3,2.0,1.16
+full_stack,PostgreSQL,data,788,197,25.0,16.7,1.49
+full_stack,PyTorch,ai_ml,788,11,1.4,2.2,0.64
+full_stack,Python,language,788,181,23.0,24.9,0.92
+full_stack,RAG,ai_ml,788,16,2.0,2.0,1.02
+full_stack,React,web,788,347,44.0,22.4,1.97
+full_stack,React Native,web,788,23,2.9,2.9,0.99
+full_stack,Reinforcement Learning,ai_ml,788,1,0.1,0.4,0.29
+full_stack,Ruby,language,788,49,6.2,4.4,1.42
+full_stack,Rust,language,788,24,3.0,8.3,0.37
+full_stack,SQL,language,788,35,4.4,3.9,1.15
+full_stack,Scala,language,788,1,0.1,0.9,0.15
+full_stack,Snowflake,data,788,6,0.8,1.5,0.52
+full_stack,Spark,data,788,3,0.4,0.7,0.52
+full_stack,Swift,language,788,5,0.6,1.5,0.43
+full_stack,TensorFlow,ai_ml,788,0,0.0,0.5,0.00
+full_stack,Terraform,cloud_infra,788,21,2.7,5.7,0.47
+full_stack,TypeScript,language,788,308,39.1,23.3,1.68
+full_stack,Vector DB,ai_ml,788,2,0.3,0.9,0.28
+full_stack,dbt,data,788,9,1.1,0.9,1.28
+ml_ai_engineer,AI Agents,ai_ml,531,132,24.9,12.4,2.01
+ml_ai_engineer,AWS,cloud_infra,531,65,12.2,15.3,0.80
+ml_ai_engineer,Airflow,data,531,2,0.4,0.8,0.49
+ml_ai_engineer,Azure,cloud_infra,531,18,3.4,2.5,1.34
+ml_ai_engineer,C#,language,531,9,1.7,2.6,0.66
+ml_ai_engineer,C++,language,531,13,2.4,4.3,0.57
+ml_ai_engineer,CUDA,ai_ml,531,7,1.3,0.8,1.72
+ml_ai_engineer,ClickHouse,data,531,2,0.4,1.1,0.34
+ml_ai_engineer,Computer Vision,ai_ml,531,27,5.1,2.0,2.54
+ml_ai_engineer,Django,web,531,10,1.9,2.6,0.71
+ml_ai_engineer,Docker,cloud_infra,531,21,4.0,5.7,0.70
+ml_ai_engineer,Elixir,language,531,1,0.2,1.1,0.16
+ml_ai_engineer,Fine-tuning,ai_ml,531,38,7.2,1.3,5.32
+ml_ai_engineer,GCP,cloud_infra,531,29,5.5,5.8,0.94
+ml_ai_engineer,Go,language,531,38,7.2,6.7,1.07
+ml_ai_engineer,Hugging Face,ai_ml,531,15,2.8,0.9,3.07
+ml_ai_engineer,JAX,ai_ml,531,6,1.1,0.2,7.25
+ml_ai_engineer,Java,language,531,8,1.5,3.4,0.44
+ml_ai_engineer,JavaScript,language,531,10,1.9,3.6,0.52
+ml_ai_engineer,Kafka,data,531,2,0.4,1.5,0.26
+ml_ai_engineer,Kotlin,language,531,8,1.5,1.8,0.82
+ml_ai_engineer,Kubernetes,cloud_infra,531,34,6.4,9.5,0.67
+ml_ai_engineer,LLM,ai_ml,531,151,28.4,12.6,2.26
+ml_ai_engineer,LangChain,ai_ml,531,12,2.3,0.7,3.13
+ml_ai_engineer,MLOps,ai_ml,531,16,3.0,0.9,3.49
+ml_ai_engineer,MongoDB,data,531,2,0.4,1.9,0.19
+ml_ai_engineer,NLP,ai_ml,531,17,3.2,0.8,3.96
+ml_ai_engineer,Next.js,web,531,18,3.4,6.0,0.56
+ml_ai_engineer,Node.js,web,531,19,3.6,9.4,0.38
+ml_ai_engineer,OpenAI API,ai_ml,531,26,4.9,2.0,2.49
+ml_ai_engineer,PostgreSQL,data,531,39,7.3,16.7,0.44
+ml_ai_engineer,PyTorch,ai_ml,531,55,10.4,2.2,4.72
+ml_ai_engineer,Python,language,531,174,32.8,24.9,1.31
+ml_ai_engineer,RAG,ai_ml,531,44,8.3,2.0,4.18
+ml_ai_engineer,React,web,531,68,12.8,22.4,0.57
+ml_ai_engineer,React Native,web,531,10,1.9,2.9,0.64
+ml_ai_engineer,Reinforcement Learning,ai_ml,531,8,1.5,0.4,3.43
+ml_ai_engineer,Ruby,language,531,11,2.1,4.4,0.47
+ml_ai_engineer,Rust,language,531,31,5.8,8.3,0.71
+ml_ai_engineer,SQL,language,531,12,2.3,3.9,0.59
+ml_ai_engineer,Scala,language,531,1,0.2,0.9,0.22
+ml_ai_engineer,Snowflake,data,531,4,0.8,1.5,0.52
+ml_ai_engineer,Spark,data,531,5,0.9,0.7,1.28
+ml_ai_engineer,Swift,language,531,5,0.9,1.5,0.64
+ml_ai_engineer,TensorFlow,ai_ml,531,19,3.6,0.5,6.64
+ml_ai_engineer,Terraform,cloud_infra,531,20,3.8,5.7,0.67
+ml_ai_engineer,TypeScript,language,531,81,15.3,23.3,0.66
+ml_ai_engineer,Vector DB,ai_ml,531,19,3.6,0.9,3.88
+ml_ai_engineer,dbt,data,531,1,0.2,0.9,0.21
+mobile,AI Agents,ai_ml,96,3,3.1,12.4,0.25
+mobile,AWS,cloud_infra,96,17,17.7,15.3,1.16
+mobile,Airflow,data,96,0,0.0,0.8,0.00
+mobile,Azure,cloud_infra,96,0,0.0,2.5,0.00
+mobile,C#,language,96,2,2.1,2.6,0.81
+mobile,C++,language,96,13,13.5,4.3,3.14
+mobile,CUDA,ai_ml,96,0,0.0,0.8,0.00
+mobile,ClickHouse,data,96,0,0.0,1.1,0.00
+mobile,Computer Vision,ai_ml,96,1,1.0,2.0,0.52
+mobile,Django,web,96,5,5.2,2.6,1.98
+mobile,Docker,cloud_infra,96,0,0.0,5.7,0.00
+mobile,Elixir,language,96,1,1.0,1.1,0.91
+mobile,Fine-tuning,ai_ml,96,0,0.0,1.3,0.00
+mobile,GCP,cloud_infra,96,2,2.1,5.8,0.36
+mobile,Go,language,96,10,10.4,6.7,1.55
+mobile,Hugging Face,ai_ml,96,0,0.0,0.9,0.00
+mobile,JAX,ai_ml,96,0,0.0,0.2,0.00
+mobile,Java,language,96,0,0.0,3.4,0.00
+mobile,JavaScript,language,96,1,1.0,3.6,0.29
+mobile,Kafka,data,96,2,2.1,1.5,1.41
+mobile,Kotlin,language,96,19,19.8,1.8,10.74
+mobile,Kubernetes,cloud_infra,96,1,1.0,9.5,0.11
+mobile,LLM,ai_ml,96,3,3.1,12.6,0.25
+mobile,LangChain,ai_ml,96,0,0.0,0.7,0.00
+mobile,MLOps,ai_ml,96,0,0.0,0.9,0.00
+mobile,MongoDB,data,96,1,1.0,1.9,0.54
+mobile,NLP,ai_ml,96,2,2.1,0.8,2.58
+mobile,Next.js,web,96,7,7.3,6.0,1.21
+mobile,Node.js,web,96,3,3.1,9.4,0.33
+mobile,OpenAI API,ai_ml,96,0,0.0,2.0,0.00
+mobile,PostgreSQL,data,96,9,9.4,16.7,0.56
+mobile,PyTorch,ai_ml,96,0,0.0,2.2,0.00
+mobile,Python,language,96,21,21.9,24.9,0.88
+mobile,RAG,ai_ml,96,1,1.0,2.0,0.53
+mobile,React,web,96,27,28.1,22.4,1.26
+mobile,React Native,web,96,34,35.4,2.9,12.01
+mobile,Reinforcement Learning,ai_ml,96,0,0.0,0.4,0.00
+mobile,Ruby,language,96,2,2.1,4.4,0.48
+mobile,Rust,language,96,3,3.1,8.3,0.38
+mobile,SQL,language,96,1,1.0,3.9,0.27
+mobile,Scala,language,96,2,2.1,0.9,2.45
+mobile,Snowflake,data,96,0,0.0,1.5,0.00
+mobile,Spark,data,96,0,0.0,0.7,0.00
+mobile,Swift,language,96,32,33.3,1.5,22.62
+mobile,TensorFlow,ai_ml,96,0,0.0,0.5,0.00
+mobile,Terraform,cloud_infra,96,0,0.0,5.7,0.00
+mobile,TypeScript,language,96,25,26.0,23.3,1.12
+mobile,Vector DB,ai_ml,96,0,0.0,0.9,0.00
+mobile,dbt,data,96,0,0.0,0.9,0.00
+multiple_roles,AI Agents,ai_ml,749,96,12.8,12.4,1.03
+multiple_roles,AWS,cloud_infra,749,148,19.8,15.3,1.29
+multiple_roles,Airflow,data,749,11,1.5,0.8,1.92
+multiple_roles,Azure,cloud_infra,749,27,3.6,2.5,1.42
+multiple_roles,C#,language,749,6,0.8,2.6,0.31
+multiple_roles,C++,language,749,17,2.3,4.3,0.53
+multiple_roles,CUDA,ai_ml,749,3,0.4,0.8,0.52
+multiple_roles,ClickHouse,data,749,19,2.5,1.1,2.27
+multiple_roles,Computer Vision,ai_ml,749,27,3.6,2.0,1.80
+multiple_roles,Django,web,749,14,1.9,2.6,0.71
+multiple_roles,Docker,cloud_infra,749,60,8.0,5.7,1.41
+multiple_roles,Elixir,language,749,7,0.9,1.1,0.81
+multiple_roles,Fine-tuning,ai_ml,749,14,1.9,1.3,1.39
+multiple_roles,GCP,cloud_infra,749,57,7.6,5.8,1.31
+multiple_roles,Go,language,749,38,5.1,6.7,0.76
+multiple_roles,Hugging Face,ai_ml,749,24,3.2,0.9,3.48
+multiple_roles,JAX,ai_ml,749,0,0.0,0.2,0.00
+multiple_roles,Java,language,749,24,3.2,3.4,0.93
+multiple_roles,JavaScript,language,749,21,2.8,3.6,0.77
+multiple_roles,Kafka,data,749,8,1.1,1.5,0.72
+multiple_roles,Kotlin,language,749,21,2.8,1.8,1.52
+multiple_roles,Kubernetes,cloud_infra,749,88,11.7,9.5,1.23
+multiple_roles,LLM,ai_ml,749,175,23.4,12.6,1.86
+multiple_roles,LangChain,ai_ml,749,10,1.3,0.7,1.85
+multiple_roles,MLOps,ai_ml,749,9,1.2,0.9,1.39
+multiple_roles,MongoDB,data,749,25,3.3,1.9,1.72
+multiple_roles,NLP,ai_ml,749,8,1.1,0.8,1.32
+multiple_roles,Next.js,web,749,56,7.5,6.0,1.24
+multiple_roles,Node.js,web,749,90,12.0,9.4,1.27
+multiple_roles,OpenAI API,ai_ml,749,16,2.1,2.0,1.08
+multiple_roles,PostgreSQL,data,749,143,19.1,16.7,1.14
+multiple_roles,PyTorch,ai_ml,749,43,5.7,2.2,2.61
+multiple_roles,Python,language,749,217,29.0,24.9,1.16
+multiple_roles,RAG,ai_ml,749,19,2.5,2.0,1.28
+multiple_roles,React,web,749,197,26.3,22.4,1.17
+multiple_roles,React Native,web,749,24,3.2,2.9,1.09
+multiple_roles,Reinforcement Learning,ai_ml,749,3,0.4,0.4,0.91
+multiple_roles,Ruby,language,749,21,2.8,4.4,0.64
+multiple_roles,Rust,language,749,47,6.3,8.3,0.76
+multiple_roles,SQL,language,749,32,4.3,3.9,1.11
+multiple_roles,Scala,language,749,21,2.8,0.9,3.30
+multiple_roles,Snowflake,data,749,25,3.3,1.5,2.29
+multiple_roles,Spark,data,749,12,1.6,0.7,2.17
+multiple_roles,Swift,language,749,5,0.7,1.5,0.45
+multiple_roles,TensorFlow,ai_ml,749,15,2.0,0.5,3.72
+multiple_roles,Terraform,cloud_infra,749,65,8.7,5.7,1.53
+multiple_roles,TypeScript,language,749,206,27.5,23.3,1.18
+multiple_roles,Vector DB,ai_ml,749,13,1.7,0.9,1.88
+multiple_roles,dbt,data,749,8,1.1,0.9,1.20
+other,AI Agents,ai_ml,248,16,6.5,12.4,0.52
+other,AWS,cloud_infra,248,34,13.7,15.3,0.90
+other,Airflow,data,248,1,0.4,0.8,0.53
+other,Azure,cloud_infra,248,12,4.8,2.5,1.91
+other,C#,language,248,3,1.2,2.6,0.47
+other,C++,language,248,27,10.9,4.3,2.53
+other,CUDA,ai_ml,248,22,8.9,0.8,11.59
+other,ClickHouse,data,248,2,0.8,1.1,0.72
+other,Computer Vision,ai_ml,248,23,9.3,2.0,4.64
+other,Django,web,248,2,0.8,2.6,0.31
+other,Docker,cloud_infra,248,14,5.6,5.7,0.99
+other,Elixir,language,248,1,0.4,1.1,0.35
+other,Fine-tuning,ai_ml,248,0,0.0,1.3,0.00
+other,GCP,cloud_infra,248,5,2.0,5.8,0.35
+other,Go,language,248,24,9.7,6.7,1.44
+other,Hugging Face,ai_ml,248,1,0.4,0.9,0.44
+other,JAX,ai_ml,248,2,0.8,0.2,5.17
+other,Java,language,248,21,8.5,3.4,2.46
+other,JavaScript,language,248,17,6.9,3.6,1.89
+other,Kafka,data,248,0,0.0,1.5,0.00
+other,Kotlin,language,248,0,0.0,1.8,0.00
+other,Kubernetes,cloud_infra,248,13,5.2,9.5,0.55
+other,LLM,ai_ml,248,21,8.5,12.6,0.67
+other,LangChain,ai_ml,248,1,0.4,0.7,0.56
+other,MLOps,ai_ml,248,1,0.4,0.9,0.47
+other,MongoDB,data,248,4,1.6,1.9,0.83
+other,NLP,ai_ml,248,2,0.8,0.8,1.00
+other,Next.js,web,248,5,2.0,6.0,0.33
+other,Node.js,web,248,4,1.6,9.4,0.17
+other,OpenAI API,ai_ml,248,1,0.4,2.0,0.20
+other,PostgreSQL,data,248,27,10.9,16.7,0.65
+other,PyTorch,ai_ml,248,4,1.6,2.2,0.73
+other,Python,language,248,69,27.8,24.9,1.12
+other,RAG,ai_ml,248,5,2.0,2.0,1.02
+other,React,web,248,51,20.6,22.4,0.92
+other,React Native,web,248,9,3.6,2.9,1.23
+other,Reinforcement Learning,ai_ml,248,0,0.0,0.4,0.00
+other,Ruby,language,248,15,6.0,4.4,1.39
+other,Rust,language,248,22,8.9,8.3,1.07
+other,SQL,language,248,9,3.6,3.9,0.94
+other,Scala,language,248,0,0.0,0.9,0.00
+other,Snowflake,data,248,0,0.0,1.5,0.00
+other,Spark,data,248,0,0.0,0.7,0.00
+other,Swift,language,248,1,0.4,1.5,0.27
+other,TensorFlow,ai_ml,248,0,0.0,0.5,0.00
+other,Terraform,cloud_infra,248,23,9.3,5.7,1.64
+other,TypeScript,language,248,48,19.4,23.3,0.83
+other,Vector DB,ai_ml,248,0,0.0,0.9,0.00
+other,dbt,data,248,0,0.0,0.9,0.00
+product_design,AI Agents,ai_ml,117,11,9.4,12.4,0.76
+product_design,AWS,cloud_infra,117,4,3.4,15.3,0.22
+product_design,Airflow,data,117,0,0.0,0.8,0.00
+product_design,Azure,cloud_infra,117,0,0.0,2.5,0.00
+product_design,C#,language,117,0,0.0,2.6,0.00
+product_design,C++,language,117,0,0.0,4.3,0.00
+product_design,CUDA,ai_ml,117,0,0.0,0.8,0.00
+product_design,ClickHouse,data,117,1,0.9,1.1,0.76
+product_design,Computer Vision,ai_ml,117,0,0.0,2.0,0.00
+product_design,Django,web,117,4,3.4,2.6,1.30
+product_design,Docker,cloud_infra,117,2,1.7,5.7,0.30
+product_design,Elixir,language,117,0,0.0,1.1,0.00
+product_design,Fine-tuning,ai_ml,117,0,0.0,1.3,0.00
+product_design,GCP,cloud_infra,117,5,4.3,5.8,0.73
+product_design,Go,language,117,1,0.9,6.7,0.13
+product_design,Hugging Face,ai_ml,117,0,0.0,0.9,0.00
+product_design,JAX,ai_ml,117,0,0.0,0.2,0.00
+product_design,Java,language,117,1,0.9,3.4,0.25
+product_design,JavaScript,language,117,0,0.0,3.6,0.00
+product_design,Kafka,data,117,0,0.0,1.5,0.00
+product_design,Kotlin,language,117,2,1.7,1.8,0.93
+product_design,Kubernetes,cloud_infra,117,3,2.6,9.5,0.27
+product_design,LLM,ai_ml,117,5,4.3,12.6,0.34
+product_design,LangChain,ai_ml,117,0,0.0,0.7,0.00
+product_design,MLOps,ai_ml,117,2,1.7,0.9,1.98
+product_design,MongoDB,data,117,0,0.0,1.9,0.00
+product_design,NLP,ai_ml,117,0,0.0,0.8,0.00
+product_design,Next.js,web,117,1,0.9,6.0,0.14
+product_design,Node.js,web,117,1,0.9,9.4,0.09
+product_design,OpenAI API,ai_ml,117,3,2.6,2.0,1.30
+product_design,PostgreSQL,data,117,13,11.1,16.7,0.66
+product_design,PyTorch,ai_ml,117,0,0.0,2.2,0.00
+product_design,Python,language,117,4,3.4,24.9,0.14
+product_design,RAG,ai_ml,117,1,0.9,2.0,0.43
+product_design,React,web,117,13,11.1,22.4,0.50
+product_design,React Native,web,117,6,5.1,2.9,1.74
+product_design,Reinforcement Learning,ai_ml,117,0,0.0,0.4,0.00
+product_design,Ruby,language,117,3,2.6,4.4,0.59
+product_design,Rust,language,117,3,2.6,8.3,0.31
+product_design,SQL,language,117,2,1.7,3.9,0.44
+product_design,Scala,language,117,0,0.0,0.9,0.00
+product_design,Snowflake,data,117,2,1.7,1.5,1.17
+product_design,Spark,data,117,0,0.0,0.7,0.00
+product_design,Swift,language,117,0,0.0,1.5,0.00
+product_design,TensorFlow,ai_ml,117,0,0.0,0.5,0.00
+product_design,Terraform,cloud_infra,117,0,0.0,5.7,0.00
+product_design,TypeScript,language,117,16,13.7,23.3,0.59
+product_design,Vector DB,ai_ml,117,0,0.0,0.9,0.00
+product_design,dbt,data,117,0,0.0,0.9,0.00
+software_general,AI Agents,ai_ml,1920,230,12.0,12.4,0.97
+software_general,AWS,cloud_infra,1920,283,14.7,15.3,0.96
+software_general,Airflow,data,1920,13,0.7,0.8,0.88
+software_general,Azure,cloud_infra,1920,39,2.0,2.5,0.80
+software_general,C#,language,1920,82,4.3,2.6,1.66
+software_general,C++,language,1920,121,6.3,4.3,1.46
+software_general,CUDA,ai_ml,1920,8,0.4,0.8,0.54
+software_general,ClickHouse,data,1920,14,0.7,1.1,0.65
+software_general,Computer Vision,ai_ml,1920,15,0.8,2.0,0.39
+software_general,Django,web,1920,74,3.9,2.6,1.46
+software_general,Docker,cloud_infra,1920,91,4.7,5.7,0.83
+software_general,Elixir,language,1920,34,1.8,1.1,1.54
+software_general,Fine-tuning,ai_ml,1920,11,0.6,1.3,0.43
+software_general,GCP,cloud_infra,1920,77,4.0,5.8,0.69
+software_general,Go,language,1920,132,6.9,6.7,1.02
+software_general,Hugging Face,ai_ml,1920,11,0.6,0.9,0.62
+software_general,JAX,ai_ml,1920,1,0.1,0.2,0.33
+software_general,Java,language,1920,88,4.6,3.4,1.33
+software_general,JavaScript,language,1920,103,5.4,3.6,1.48
+software_general,Kafka,data,1920,35,1.8,1.5,1.24
+software_general,Kotlin,language,1920,28,1.5,1.8,0.79
+software_general,Kubernetes,cloud_infra,1920,191,9.9,9.5,1.04
+software_general,LLM,ai_ml,1920,185,9.6,12.6,0.77
+software_general,LangChain,ai_ml,1920,14,0.7,0.7,1.01
+software_general,MLOps,ai_ml,1920,2,0.1,0.9,0.12
+software_general,MongoDB,data,1920,40,2.1,1.9,1.07
+software_general,NLP,ai_ml,1920,7,0.4,0.8,0.45
+software_general,Next.js,web,1920,107,5.6,6.0,0.92
+software_general,Node.js,web,1920,182,9.5,9.4,1.01
+software_general,OpenAI API,ai_ml,1920,44,2.3,2.0,1.16
+software_general,PostgreSQL,data,1920,359,18.7,16.7,1.12
+software_general,PyTorch,ai_ml,1920,12,0.6,2.2,0.28
+software_general,Python,language,1920,502,26.1,24.9,1.05
+software_general,RAG,ai_ml,1920,37,1.9,2.0,0.97
+software_general,React,web,1920,471,24.5,22.4,1.09
+software_general,React Native,web,1920,54,2.8,2.9,0.95
+software_general,Reinforcement Learning,ai_ml,1920,3,0.2,0.4,0.36
+software_general,Ruby,language,1920,123,6.4,4.4,1.47
+software_general,Rust,language,1920,184,9.6,8.3,1.16
+software_general,SQL,language,1920,83,4.3,3.9,1.12
+software_general,Scala,language,1920,14,0.7,0.9,0.86
+software_general,Snowflake,data,1920,24,1.3,1.5,0.86
+software_general,Spark,data,1920,12,0.6,0.7,0.85
+software_general,Swift,language,1920,12,0.6,1.5,0.42
+software_general,TensorFlow,ai_ml,1920,2,0.1,0.5,0.19
+software_general,Terraform,cloud_infra,1920,82,4.3,5.7,0.76
+software_general,TypeScript,language,1920,483,25.2,23.3,1.08
+software_general,Vector DB,ai_ml,1920,13,0.7,0.9,0.74
+software_general,dbt,data,1920,16,0.8,0.9,0.93
+unknown,AI Agents,ai_ml,1539,153,9.9,12.4,0.80
+unknown,AWS,cloud_infra,1539,126,8.2,15.3,0.53
+unknown,Airflow,data,1539,9,0.6,0.8,0.76
+unknown,Azure,cloud_infra,1539,23,1.5,2.5,0.59
+unknown,C#,language,1539,37,2.4,2.6,0.94
+unknown,C++,language,1539,58,3.8,4.3,0.87
+unknown,CUDA,ai_ml,1539,8,0.5,0.8,0.68
+unknown,ClickHouse,data,1539,8,0.5,1.1,0.46
+unknown,Computer Vision,ai_ml,1539,26,1.7,2.0,0.85
+unknown,Django,web,1539,21,1.4,2.6,0.52
+unknown,Docker,cloud_infra,1539,46,3.0,5.7,0.53
+unknown,Elixir,language,1539,13,0.8,1.1,0.74
+unknown,Fine-tuning,ai_ml,1539,21,1.4,1.3,1.01
+unknown,GCP,cloud_infra,1539,92,6.0,5.8,1.03
+unknown,Go,language,1539,98,6.4,6.7,0.95
+unknown,Hugging Face,ai_ml,1539,9,0.6,0.9,0.63
+unknown,JAX,ai_ml,1539,1,0.1,0.2,0.42
+unknown,Java,language,1539,34,2.2,3.4,0.64
+unknown,JavaScript,language,1539,46,3.0,3.6,0.82
+unknown,Kafka,data,1539,20,1.3,1.5,0.88
+unknown,Kotlin,language,1539,34,2.2,1.8,1.20
+unknown,Kubernetes,cloud_infra,1539,93,6.0,9.5,0.63
+unknown,LLM,ai_ml,1539,163,10.6,12.6,0.84
+unknown,LangChain,ai_ml,1539,6,0.4,0.7,0.54
+unknown,MLOps,ai_ml,1539,10,0.6,0.9,0.75
+unknown,MongoDB,data,1539,14,0.9,1.9,0.47
+unknown,NLP,ai_ml,1539,9,0.6,0.8,0.72
+unknown,Next.js,web,1539,78,5.1,6.0,0.84
+unknown,Node.js,web,1539,128,8.3,9.4,0.88
+unknown,OpenAI API,ai_ml,1539,15,1.0,2.0,0.49
+unknown,PostgreSQL,data,1539,179,11.6,16.7,0.69
+unknown,PyTorch,ai_ml,1539,10,0.6,2.2,0.30
+unknown,Python,language,1539,286,18.6,24.9,0.75
+unknown,RAG,ai_ml,1539,15,1.0,2.0,0.49
+unknown,React,web,1539,262,17.0,22.4,0.76
+unknown,React Native,web,1539,27,1.8,2.9,0.60
+unknown,Reinforcement Learning,ai_ml,1539,15,1.0,0.4,2.22
+unknown,Ruby,language,1539,45,2.9,4.4,0.67
+unknown,Rust,language,1539,145,9.4,8.3,1.14
+unknown,SQL,language,1539,37,2.4,3.9,0.62
+unknown,Scala,language,1539,2,0.1,0.9,0.15
+unknown,Snowflake,data,1539,21,1.4,1.5,0.93
+unknown,Spark,data,1539,8,0.5,0.7,0.71
+unknown,Swift,language,1539,36,2.3,1.5,1.59
+unknown,TensorFlow,ai_ml,1539,1,0.1,0.5,0.12
+unknown,Terraform,cloud_infra,1539,46,3.0,5.7,0.53
+unknown,TypeScript,language,1539,272,17.7,23.3,0.76
+unknown,Vector DB,ai_ml,1539,9,0.6,0.9,0.63
+unknown,dbt,data,1539,9,0.6,0.9,0.65

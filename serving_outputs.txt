@@ -1,0 +1,72 @@
+Null display is "-".
+=== S1: serving row counts ===
+ clean_posts | flagged_names_excluded | serving_posts | companies | companies_with_ai_roles 
+-------------+------------------------+---------------+-----------+-------------------------
+        7056 |                    352 |          6704 |      2964 |                     618
+
+=== S2: why names were excluded from the join ===
+       company_flag        | posts |                                                                     examples                                                                     
+---------------------------+-------+--------------------------------------------------------------------------------------------------------------------------------------------------
+ sentence_not_name         |   176 | {"Head of Global GTM + Regional Sales Partners","Lobox Recruiter brings recruitment and profes","America First Policy Institute - Office for F"}
+ generic_or_anonymous      |    90 | {"Early-stage Startup","SEEKING FREELANCE","*Confidential Healthcare AI Startup"}
+ role_or_location_not_name |    86 | {"Location: REMOTE (anywhere)","DevOps Engineer",Location}
+
+=== S3: shared key function on layoffs-style names ===
+      name      | company_key 
+----------------+-------------
+ Monday.com     | monday
+ HubSpot, Inc.  | hubspot
+ Hubspot        | hubspot
+ Scale AI       | scaleai
+ Kombo (YC S22) | kombo
+ Booking.com    | booking
+ Zendesk Inc    | zendesk
+
+=== S4: header repairs that recovered the real employer ===
+      company_name      |                               original_header                               |            role_title             
+------------------------+-----------------------------------------------------------------------------+-----------------------------------
+ Ping Data Intelligence | Senior ML Engineer | Ping Data Intelligence | REMOTE or ONSITE (Miami, FL)  | Senior ML Engineer
+ Redistricting Data Hub | Data Analyst | Redistricting Data Hub | Remote (US)                         | Data Analyst
+ Ping Data Intelligence | Senior Software Engineer | Ping Data Intelligence | ONSITE (Delhi, India) | | Senior Software Engineer
+ Brave Software         | [BOTH FILLED] Brave Software | C++ Engineer, Filterlist Engineer | REMOTE | | C++ Engineer, Filterlist Engineer
+ PhysicianX             | Founding Engineer | PhysicianX | 160k-250k + Equity | Full-Time | Remote (B | Founding Engineer
+ Fliki.ai Dubai         | Fliki.ai (AI-powered video editor) Dubai, UAE / Bangalore, India | ONSITE | | -
+
+=== S5: one company, several spellings, one key ===
+    company_key     | name_variants |                   spellings                   
+--------------------+---------------+-----------------------------------------------
+ adacore            |             2 | {AdaCore,Adacore}
+ apmhelp            |             2 | {"APM Help",APMHelp}
+ around             |             2 | {ARound,Around}
+ artificialanalysis |             2 | {"ARTIFICIAL ANALYSIS","Artificial Analysis"}
+ broadn             |             2 | {Broadn,broadn}
+ careignition       |             2 | {CareIgnition,Careignition}
+
+=== S6: most frequent posters ===
+  company_name   | n_posts | n_ai_role_posts | months_active | first_posted | last_posted 
+-----------------+---------+-----------------+---------------+--------------+-------------
+ Coder           |      23 |              13 |            23 | 2025-01-08   | 2026-11-04
+ DuckDuckGo      |      23 |               5 |            23 | 2025-01-06   | 2026-11-02
+ MONUMENTAL      |      23 |               0 |            23 | 2025-01-02   | 2026-11-02
+ PlantingSpace   |      23 |               4 |            23 | 2025-01-02   | 2026-11-03
+ Better Stack    |      22 |               0 |            22 | 2025-01-02   | 2026-11-02
+ Tandem Health   |      21 |               0 |            21 | 2025-01-02   | 2026-11-02
+ Spacelift       |      20 |               0 |            20 | 2025-01-02   | 2026-09-01
+ Uncountable     |      20 |               2 |            20 | 2025-01-03   | 2026-11-02
+ Charge Robotics |      19 |               0 |            19 | 2025-01-02   | 2026-11-03
+ Freeform        |      19 |               0 |            19 | 2025-01-06   | 2026-10-07
+
+=== S7: short keys to review by hand when they match ===
+ short_key_companies |                     examples                      
+---------------------+---------------------------------------------------
+                 242 | {ML6,yeet,Seeq,Onja,Fold,AREO,Puma,krea,FUTO,E2B}
+
+=== S8: sample of the post-level join table ===
+ post_id  |   company_name    |   company_key    | posted_date | ai_category |                role_title                |                    hn_url                     
+----------+-------------------+------------------+-------------+-------------+------------------------------------------+-----------------------------------------------
+ 50518905 | outGoing          | outgoing         | 2026-11-16  | non_ai      | Software Engineer                        | https://news.ycombinator.com/item?id=50518905
+ 50488627 | Common Prefix     | commonprefix     | 2026-11-13  | non_ai      | Senior Software Engineer                 | https://news.ycombinator.com/item?id=50488627
+ 50487782 | Joulent           | joulent          | 2026-11-13  | ai_role     | AI Engineer, Company Brain               | https://news.ycombinator.com/item?id=50487782
+ 50487397 | Bonfire Analytics | bonfireanalytics | 2026-11-13  | ai_role     | Senior Data Scientist, Staff Data Scient | https://news.ycombinator.com/item?id=50487397
+ 50483905 | Bechtel           | bechtel          | 2026-11-13  | ai_adjacent | -                                        | https://news.ycombinator.com/item?id=50483905
+

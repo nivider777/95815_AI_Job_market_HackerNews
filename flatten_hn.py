@@ -75,6 +75,39 @@ LOC_HINT = re.compile(
     r"anywhere|global|timezone|est|pst|cet|utc)\b|,\s*[A-Z]{2}\b", re.I)
 
 
+ROLE_NOUN = r"(engineers?|developers?|scientists?|designers?|analysts?|interns?(?:hips?)?|" \
+            r"devops|sre|programmers?|consultants?|managers?|researchers?|leads?)"
+ENDS_WITH_ROLE = re.compile(ROLE_NOUN + r"\s*(\(.*\))?\s*$", re.I)
+HAS_ROLE_NOUN = re.compile(r"\b" + ROLE_NOUN + r"\b", re.I)
+NOT_A_NAME = re.compile(r"^(remote|fully remote|onsite|on-site|hybrid|location|title|role|roles|"
+                        r"position|positions|hiring|we are hiring|we're hiring|full[- ]?time|"
+                        r"part[- ]?time|contract)\b", re.I)
+SEEKER_TEMPLATE = re.compile(r"^\s*location:.*\n\s*remote:.*\n\s*willing to relocate", re.I)
+
+
+def looks_like_company(seg):
+    """A header segment that is plausibly an employer name (not role/location/type/pay/url)."""
+    return (0 < len(seg) <= 40 and not HAS_ROLE_NOUN.search(seg) and not LOC_HINT.search(seg)
+            and not TYPE_WORDS.search(seg) and not REMOTE_WORDS.search(seg)
+            and not URL_RE.search(seg) and not (MONEY_HINT.search(seg) and re.search(r"\d", seg)))
+
+
+def pick_company(parts, issues):
+    """Reorder header segments so the employer comes first.
+    'Company - Role' in one field -> split it; 'Role | Company | ...' -> swap the first two."""
+    seg0 = parts[0]
+    halves = re.split(r"\s+[-–—]\s+", seg0, 1)
+    if len(halves) == 2 and not ENDS_WITH_ROLE.search(halves[0]) and (
+            HAS_ROLE_NOUN.search(halves[1]) or TYPE_WORDS.search(halves[1])
+            or REMOTE_WORDS.search(halves[1]) or LOC_HINT.search(halves[1])):
+        issues["company:split_company_dash_role"] += 1
+        return [halves[0].strip(), halves[1].strip()] + parts[1:]
+    if ENDS_WITH_ROLE.search(seg0) and len(parts) > 1 and looks_like_company(parts[1]):
+        issues["company:role_first_header"] += 1
+        return [parts[1], parts[0]] + parts[2:]
+    return parts
+
+
 def split_header(first_line):
     parts = [p.strip() for p in re.split(r"\s*\|\s*", first_line) if p.strip()]
     return parts
@@ -117,6 +150,8 @@ def clean_company(raw):
         name = m.group(1)
     name = YC_TAG.sub("", name)
     name = re.sub(r"\(.*?\)|\[.*?\]", "", name)  # other parentheticals and [notes]
+    name = re.split(r"\s*[\[(]", name, 1)[0]       # unclosed "[" or "(" -> cut there
+    name = re.split(r"\s*,", name, 1)[0]            # "Name, Switzerland" / "Name, Inc" -> Name
     name = URL_RE.sub("", name)
     name = re.sub(r"^[^\w]+|[^\w.!)]+$", "", name)   # leading #, **, /, trailing junk
     name = re.sub(r"https?://", "", name).strip(" -–—:/")
@@ -232,7 +267,8 @@ SKILLS = {
     "Azure": ("cloud_infra", r"\bazure\b"), "Kubernetes": ("cloud_infra", r"\bkubernetes\b|\bk8s\b"),
     "Docker": ("cloud_infra", r"\bdocker\b"), "Terraform": ("cloud_infra", r"\bterraform\b"),
     # web
-    "React": ("web", r"\breact\b"), "Node.js": ("web", r"\bnode(\.js|js)?\b"),
+    "React": ("web", r"\breact\b(?![\s-]*native)"),
+    "React Native": ("web", r"\breact[\s-]*native\b"), "Node.js": ("web", r"\bnode(\.js|js)?\b"),
     "Next.js": ("web", r"\bnext\.?js\b"), "Django": ("web", r"\bdjango\b"),
 }
 SKILL_RE = {s: re.compile(p, re.I) for s, (_, p) in SKILLS.items()}
@@ -312,6 +348,9 @@ def main():
                 parts, header_format = [first_line], "freeform"
             issues["header:no_pipe_" + header_format] += 1
 
+        if SEEKER_TEMPLATE.search(text):
+            reject("job_seeker_not_employer", first_line[:120])   # "Location: / Remote: / Willing to relocate:"
+            continue
         if re.search(r"position (has been |is )?filled|no longer hiring|\[closed\]|^\W*closed\W", first_line, re.I):
             reject("position_filled_or_closed", first_line[:120])
             continue
@@ -323,6 +362,8 @@ def main():
             reject("not_a_job_post", text[:120])   # meta comments, questions to the thread
             continue
 
+        if header_format != "freeform":
+            parts = pick_company(parts, issues)
         company_raw = parts[0][:150]
         if URL_RE.fullmatch(parts[0]) and len(parts) > 1 and not ROLE_WORDS.search(parts[1]) \
                 and not LOC_HINT.search(parts[1]):
@@ -337,8 +378,11 @@ def main():
         company_flag = None
         if len(company) > 50 or len(company.split()) > 6:
             company_flag = "sentence_not_name"
-        elif company_key in GENERIC_COMPANY or company_key.startswith("stealth"):
+        elif (company_key in GENERIC_COMPANY or company_key.startswith(("stealth", "seeking"))
+              or (company_key.endswith("startup") and len(company.split()) <= 4)):
             company_flag = "generic_or_anonymous"
+        elif NOT_A_NAME.search(company) or ENDS_WITH_ROLE.search(company):
+            company_flag = "role_or_location_not_name"
         if company_flag:
             issues["company:" + company_flag] += 1
         if company != company_raw.strip():
@@ -513,6 +557,9 @@ def main():
         "header:no_pipe_freeform": "company from text before 'is hiring'/punctuation",
         "company:normalized": "YC tags, suffixes, domains stripped; raw kept",
         "company:url_first_header": "header began with a URL; next segment used as company",
+        "company:split_company_dash_role": "'Company - Role' in one field; left side used as company",
+        "company:role_first_header": "header began with the role; second field used as company",
+        "company:role_or_location_not_name": "kept, company_flag set; excluded from joins",
         "company:yc_tag_removed": "removed from name",
         "company:multiple_posts_same_month(groups)": "kept, count stored in company_month_posts",
         "company:sentence_not_name": "kept, company_flag set; excluded from joins",

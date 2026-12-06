@@ -2,17 +2,17 @@ Null display is "(null)".
 === V1: row reconciliation (raw = clean + rejected) ===
  raw_posts | clean_posts | rejected_posts | reconciles | skill_rows | distinct_skills 
 -----------+-------------+----------------+------------+------------+-----------------
-      7180 |        7076 |            104 | t          |      17266 |              48
+      7180 |        7056 |            124 | t          |      17244 |              49
 
 === V2: coverage ===
  first_month | last_month | threads | distinct_companies 
 -------------+------------+---------+--------------------
- 2025-01-01  | 2026-11-01 |      23 |               3040
+ 2025-01-01  | 2026-11-01 |      23 |               2964
 
 === V3: missing values in clean.hn_postings (not imputed) ===
  role_missing | location_missing | work_mode_missing | employment_type_missing | salary_missing | total 
 --------------+------------------+-------------------+-------------------------+----------------+-------
-         1570 |              652 |               726 |                    2399 |           5414 |  7076
+         1539 |              623 |               725 |                    2379 |           5394 |  7056
 
 === E1: free-text header -> columns (pipe format) ===
  post_id  |                              header_line                               |    company_name     |                 role_title                  |             location_raw              | work_mode | employment_type 
@@ -27,27 +27,28 @@ Null display is "(null)".
  header_format | posts |                        example_header                        |                           parsed_company                           
 ---------------+-------+--------------------------------------------------------------+--------------------------------------------------------------------
  pipe          |  6386 | Zetier | Multiple US Locations (VA, PA, FL, CA, NY) | ONSITE | Zetier
- freeform      |   386 | Loop is on a mission to unlock profits trapped in the supply | Loop is on a mission to unlock profits trapped in the supply chain
- dash          |   162 | Beekeeper Studio - open source database management app - htt | Beekeeper Studio
+ freeform      |   367 | Loop is on a mission to unlock profits trapped in the supply | Loop is on a mission to unlock profits trapped in the supply chain
+ dash          |   161 | Beekeeper Studio - open source database management app - htt | Beekeeper Studio
  pipe_partial  |   142 | 10x Genomics | REMOTE (US) + ONSITE/HYBRID (Pleasanton, CA)  | 10x Genomics
 
 === E3: company normalization (YC tags, suffixes, domains) ===
-             company_raw             |            company_name            |           company_key           
--------------------------------------+------------------------------------+---------------------------------
- *Confidential Healthcare AI Startup | Confidential Healthcare AI Startup | confidentialhealthcareaistartup
- Seal (YC S20)                       | Seal                               | seal
- Piramidal (YC W24)                  | Piramidal                          | piramidal
- Oscilar.com                         | Oscilar                            | oscilar
- Clad (YC W23)                       | Clad                               | clad
- Modash.io                           | Modash                             | modash
- Baserow (https://baserow.io)        | Baserow                            | baserow
- *Software Engineer                  | Software Engineer                  | softwareengineer
+             company_raw              |    company_name     |   company_key   
+--------------------------------------+---------------------+-----------------
+ Seal (YC S20)                        | Seal                | seal
+ Piramidal (YC W24)                   | Piramidal           | piramidal
+ Oscilar.com                          | Oscilar             | oscilar
+ Clad (YC W23)                        | Clad                | clad
+ Modash.io                            | Modash              | modash
+ Baserow (https://baserow.io)         | Baserow             | baserow
+ Don't Use This Code: https://dutc.io | Don't Use This Code | dontusethiscode
+ Subimage (YC W25)                    | Subimage            | subimage
 
 === E4: company names flagged, kept but excluded from joins ===
-     company_flag     | posts |                                                                                       examples                                                                                        
-----------------------+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
- generic_or_anonymous |    59 | {Stealth,"Drone startup",Company}
- sentence_not_name    |   197 | {"Loop is on a mission to unlock profits trapped in the supply","Pliant / Backend Engineer / Remote within EU / Full-time","Lead front-end software engineer Auckland / New Zealand"}
+       company_flag        | posts |                                                                                       examples                                                                                        
+---------------------------+-------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ generic_or_anonymous      |    90 | {Stealth,"Drone startup",Company}
+ role_or_location_not_name |    86 | {REMOTE,"C++ Software Developers","We are Hiring at V7!"}
+ sentence_not_name         |   176 | {"Loop is on a mission to unlock profits trapped in the supply","Pliant / Backend Engineer / Remote within EU / Full-time","Lead front-end software engineer Auckland / New Zealand"}
 
 === E5: salary text -> annual numbers (incl. monthly/hourly, non-USD) ===
  post_id  | cur | period | salary_min | salary_max | salary_annual_min | salary_annual_max |            source_text            
@@ -89,77 +90,77 @@ Null display is "(null)".
           reason           | posts |                                example                                 
 ---------------------------+-------+------------------------------------------------------------------------
  not_a_job_post            |    72 | Edge Delta is hiring: Edited: Thanks for your interest. I need to dele
+ job_seeker_not_employer   |    25 | Location: Ukraine Remote: Yes Willing to relocate: No Technologies: An
  flagged_or_dead           |     9 | [flagged]
  duplicate_text_same_month |     7 | KingWebmaster | Senior PHP Developer | Fully remote (Europe) We're see
- job_seeker_not_employer   |     6 | I'm looking for opportunities Please contact at [email removed]  https
  position_filled_or_closed |     6 | * CLOSED * SiteWorx Software | Director Engineering | Remote (US) / Bo
- no_company_name           |     3 | ----------------------------------------------------------- 1099 OR Eq
+ no_company_name           |     4 | ----------------------------------------------------------- 1099 OR Eq
  deleted_or_empty          |     1 | (null)
 
 === E10: AI classification ===
  ai_category | posts | pct  |                                     example_roles                                     
 -------------+-------+------+---------------------------------------------------------------------------------------
- non_ai      |  3053 | 43.1 | {"Software Engineer","Software Engineer & Data Analyst"}
- ai_adjacent |  2907 | 41.1 | {"Senior Full Stack Engineer (Frontend-Leaning)","Forward-Deployed Product Engineer"}
- ai_role     |  1116 | 15.8 | {"AI Engineer, Company Brain","Senior Data Scientist, Staff Data Scientist"}
+ non_ai      |  3047 | 43.2 | {"Software Engineer","Software Engineer & Data Analyst"}
+ ai_adjacent |  2887 | 40.9 | {"Senior Full Stack Engineer (Frontend-Leaning)","Forward-Deployed Product Engineer"}
+ ai_role     |  1122 | 15.9 | {"AI Engineer, Company Brain","Senior Data Scientist, Staff Data Scientist"}
 
 === Q1: posts per month and AI share ===
   month  | posts | pct_ai_role | pct_ai_any 
 ---------+-------+-------------+------------
  2025-01 |   274 |        15.3 |       46.7
  2025-02 |   394 |        13.2 |       42.6
- 2025-03 |   351 |        12.8 |       46.7
+ 2025-03 |   350 |        13.1 |       46.9
  2025-04 |   298 |        16.4 |       51.3
- 2025-05 |   298 |        14.8 |       49.7
- 2025-06 |   352 |        15.6 |       51.7
+ 2025-05 |   297 |        15.2 |       49.8
+ 2025-06 |   352 |        15.9 |       51.7
  2025-07 |   323 |        16.7 |       53.6
  2025-08 |   300 |        14.0 |       57.0
  2025-09 |   295 |        14.9 |       53.9
- 2025-10 |   337 |        18.7 |       57.3
- 2025-11 |   390 |        16.9 |       60.0
+ 2025-10 |   336 |        19.0 |       57.1
+ 2025-11 |   388 |        17.0 |       60.1
  2025-12 |   370 |        19.2 |       56.5
  2026-01 |   251 |        15.1 |       61.0
  2026-02 |   399 |        14.0 |       61.4
  2026-03 |   310 |        12.6 |       58.7
- 2026-04 |   322 |        17.1 |       61.8
- 2026-05 |   308 |        15.3 |       59.4
- 2026-06 |   306 |        17.0 |       65.0
+ 2026-04 |   320 |        17.2 |       61.6
+ 2026-05 |   307 |        15.6 |       59.3
+ 2026-06 |   305 |        17.0 |       64.9
  2026-07 |   251 |        14.3 |       60.6
- 2026-08 |   219 |        15.5 |       70.3
- 2026-09 |   247 |        17.4 |       66.0
- 2026-10 |   245 |        19.2 |       63.3
- 2026-11 |   236 |        17.8 |       66.1
+ 2026-08 |   216 |        15.7 |       70.4
+ 2026-09 |   245 |        17.6 |       66.5
+ 2026-10 |   243 |        19.8 |       63.0
+ 2026-11 |   232 |        18.1 |       65.5
 
 === Q2: top skills, AI roles vs other posts ===
    skill    | skill_category | ai_role_posts | other_posts 
 ------------+----------------+---------------+-------------
- Python     | language       |           358 |        1410
- LLM        | ai_ml          |           326 |         566
- AI Agents  | ai_ml          |           280 |         597
- React      | web            |           236 |        1451
- TypeScript | language       |           236 |        1418
- AWS        | cloud_infra    |           172 |         916
- PostgreSQL | data           |           149 |        1040
- Node.js    | web            |           110 |         563
- PyTorch    | ai_ml          |           105 |          52
- Kubernetes | cloud_infra    |            81 |         593
- RAG        | ai_ml          |            71 |          72
- GCP        | cloud_infra    |            70 |         342
+ Python     | language       |           362 |        1398
+ LLM        | ai_ml          |           331 |         556
+ AI Agents  | ai_ml          |           281 |         593
+ TypeScript | language       |           240 |        1402
+ React      | web            |           230 |        1351
+ AWS        | cloud_infra    |           172 |         908
+ PostgreSQL | data           |           149 |        1032
+ Node.js    | web            |           110 |         555
+ PyTorch    | ai_ml          |           107 |          48
+ Kubernetes | cloud_infra    |            84 |         588
+ GCP        | cloud_infra    |            73 |         338
+ RAG        | ai_ml          |            71 |          69
  Rust       | language       |            70 |         514
- Go         | language       |            67 |         410
- Terraform  | cloud_infra    |            60 |         340
+ Go         | language       |            70 |         404
+ Terraform  | cloud_infra    |            60 |         339
 
 === Q3: median stated USD pay (annual midpoint) by AI category ===
  ai_category |  n  | median_mid_usd 
 -------------+-----+----------------
- ai_adjacent | 572 |         187500
- ai_role     | 251 |         187500
+ ai_adjacent | 571 |         187500
+ ai_role     | 252 |         187500
  non_ai      | 639 |         175000
 
 === Q4: work mode by AI category (%) ===
  ai_category | pct_remote | pct_hybrid | pct_onsite 
 -------------+------------+------------+------------
- ai_adjacent |       51.1 |       21.1 |       27.8
- ai_role     |       54.1 |       19.6 |       26.3
- non_ai      |       62.1 |       18.8 |       19.2
+ ai_adjacent |       50.9 |       21.2 |       27.9
+ ai_role     |       53.9 |       19.8 |       26.3
+ non_ai      |       62.0 |       18.8 |       19.2
 
