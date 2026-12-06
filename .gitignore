@@ -1,5 +1,4 @@
-# generated data (rebuilt by the scripts)
-raw/
+# generated data (rebuilt by the scripts); raw/ IS committed so the pipeline runs without re-downloading
 staging/
 
 # secrets

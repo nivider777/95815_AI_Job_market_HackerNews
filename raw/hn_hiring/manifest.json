@@ -1,0 +1,163 @@
+[
+  {
+    "month": "2025-01",
+    "story_id": 42575537,
+    "file": "2025-01_42575537.json",
+    "top_level_comments": 276,
+    "fetched_at": "2026-11-22T22:14:42.075497+00:00"
+  },
+  {
+    "month": "2025-02",
+    "story_id": 42919502,
+    "file": "2025-02_42919502.json",
+    "top_level_comments": 396,
+    "fetched_at": "2026-11-22T22:14:43.765500+00:00"
+  },
+  {
+    "month": "2025-03",
+    "story_id": 43243024,
+    "file": "2025-03_43243024.json",
+    "top_level_comments": 354,
+    "fetched_at": "2026-11-22T22:14:45.289649+00:00"
+  },
+  {
+    "month": "2025-04",
+    "story_id": 43547611,
+    "file": "2025-04_43547611.json",
+    "top_level_comments": 305,
+    "fetched_at": "2026-11-22T22:14:47.100327+00:00"
+  },
+  {
+    "month": "2025-05",
+    "story_id": 43858554,
+    "file": "2025-05_43858554.json",
+    "top_level_comments": 299,
+    "fetched_at": "2026-11-22T22:14:49.158727+00:00"
+  },
+  {
+    "month": "2025-06",
+    "story_id": 44159528,
+    "file": "2025-06_44159528.json",
+    "top_level_comments": 357,
+    "fetched_at": "2026-11-22T22:14:51.088227+00:00"
+  },
+  {
+    "month": "2025-07",
+    "story_id": 44434576,
+    "file": "2025-07_44434576.json",
+    "top_level_comments": 329,
+    "fetched_at": "2026-11-22T22:14:52.778069+00:00"
+  },
+  {
+    "month": "2025-08",
+    "story_id": 44757794,
+    "file": "2025-08_44757794.json",
+    "top_level_comments": 305,
+    "fetched_at": "2026-11-22T22:14:54.566995+00:00"
+  },
+  {
+    "month": "2025-09",
+    "story_id": 45093192,
+    "file": "2025-09_45093192.json",
+    "top_level_comments": 299,
+    "fetched_at": "2026-11-22T22:14:56.538271+00:00"
+  },
+  {
+    "month": "2025-10",
+    "story_id": 45438503,
+    "file": "2025-10_45438503.json",
+    "top_level_comments": 340,
+    "fetched_at": "2026-11-22T22:14:58.135845+00:00"
+  },
+  {
+    "month": "2025-11",
+    "story_id": 45800465,
+    "file": "2025-11_45800465.json",
+    "top_level_comments": 391,
+    "fetched_at": "2026-11-22T22:14:59.757842+00:00"
+  },
+  {
+    "month": "2025-12",
+    "story_id": 46108941,
+    "file": "2025-12_46108941.json",
+    "top_level_comments": 378,
+    "fetched_at": "2026-11-22T22:15:02.347059+00:00"
+  },
+  {
+    "month": "2026-01",
+    "story_id": 46466074,
+    "file": "2026-01_46466074.json",
+    "top_level_comments": 254,
+    "fetched_at": "2026-11-22T22:15:06.458561+00:00"
+  },
+  {
+    "month": "2026-02",
+    "story_id": 46857488,
+    "file": "2026-02_46857488.json",
+    "top_level_comments": 410,
+    "fetched_at": "2026-11-22T22:15:08.778601+00:00"
+  },
+  {
+    "month": "2026-03",
+    "story_id": 47219668,
+    "file": "2026-03_47219668.json",
+    "top_level_comments": 315,
+    "fetched_at": "2026-11-22T22:15:11.885770+00:00"
+  },
+  {
+    "month": "2026-04",
+    "story_id": 47601859,
+    "file": "2026-04_47601859.json",
+    "top_level_comments": 326,
+    "fetched_at": "2026-11-22T22:15:14.509817+00:00"
+  },
+  {
+    "month": "2026-05",
+    "story_id": 47975571,
+    "file": "2026-05_47975571.json",
+    "top_level_comments": 317,
+    "fetched_at": "2026-11-22T22:15:16.347661+00:00"
+  },
+  {
+    "month": "2026-06",
+    "story_id": 48357725,
+    "file": "2026-06_48357725.json",
+    "top_level_comments": 312,
+    "fetched_at": "2026-11-22T22:15:18.067879+00:00"
+  },
+  {
+    "month": "2026-07",
+    "story_id": 48747976,
+    "file": "2026-07_48747976.json",
+    "top_level_comments": 255,
+    "fetched_at": "2026-11-22T22:15:19.980539+00:00"
+  },
+  {
+    "month": "2026-08",
+    "story_id": 49156683,
+    "file": "2026-08_49156683.json",
+    "top_level_comments": 223,
+    "fetched_at": "2026-11-22T22:15:21.703359+00:00"
+  },
+  {
+    "month": "2026-09",
+    "story_id": 49522897,
+    "file": "2026-09_49522897.json",
+    "top_level_comments": 247,
+    "fetched_at": "2026-11-22T22:15:23.337692+00:00"
+  },
+  {
+    "month": "2026-10",
+    "story_id": 49922569,
+    "file": "2026-10_49922569.json",
+    "top_level_comments": 251,
+    "fetched_at": "2026-11-22T22:15:25.052492+00:00"
+  },
+  {
+    "month": "2026-11",
+    "story_id": 50338728,
+    "file": "2026-11_50338728.json",
+    "top_level_comments": 241,
+    "fetched_at": "2026-11-22T22:15:26.780387+00:00"
+  }
+]

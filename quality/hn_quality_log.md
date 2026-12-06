@@ -1,5 +1,5 @@
 # HN 'Who is hiring?' - data quality log
-Generated 2026-12-06 20:12 UTC by flatten_hn.py
+Generated 2026-12-06 22:30 UTC by flatten_hn.py
 
 ## Row reconciliation
 - Raw top-level posts: **7180** across 23 monthly threads (2025-01 to 2026-11)

@@ -40,11 +40,14 @@ skills_outputs.txt                  output of hn_08_skills_examples.sql
 pdf_section.md                      Milestone 2 report section (HN dataset)
 video_notes.md                      Milestone 2 video notes
 final_video_notes.md                final video walkthrough script (HN segment)
+setup_for_video.sh                  one command: start Docker databases, load raw, run the pipeline (ends ALL OK)
+video_demo.sh                       during the recording: pipeline run + each stage shown, Enter between stages
 ```
 
 ## Get the data
 
-The raw JSON and the generated CSVs are not in this repository (see `.gitignore`); the scripts rebuild them.
+The raw JSON (`raw/hn_hiring/`, 13 MB) is in this repository, so the pipeline runs without re-downloading;
+the generated staging CSVs are not (see `.gitignore`) - `flatten_hn.py` rebuilds them.
 Requires Python 3.10+ (standard library only; `pymongo` for the MongoDB step).
 
 ```
@@ -146,6 +149,13 @@ layoff, J4 by industry, J5 by funding stage group.
 |---|---|---|
 | `serve.hn_company_postings` | one usable job post | `company_key`, `posted_date`, `is_ai_role`, `ai_category`, `role_title`, `hn_url` |
 | `serve.hn_company_summary` | one company | `company_key`, `n_posts`, `n_ai_role_posts`, `first_posted`, `last_posted`, `first_ai_role_post` |
+
+## Recording the video (only Docker needed)
+
+```
+bash setup_for_video.sh   # once: containers hn-postgres (port 5433) and hn-mongo (port 27018), raw load, pipeline -> ALL OK
+bash video_demo.sh        # during the recording: pipeline, then raw / staging / clean / serving, Enter between stages
+```
 
 ## Secrets
 
